@@ -1,0 +1,1008 @@
+{
+  "description": "TF-LDS experiment dataset: 100 expert technical questions with Qwen2.5-7B-Instruct responses and evaluation labels",
+  "confident_threshold": 0.12,
+  "n_total": 100,
+  "n_confident": 93,
+  "records": [
+    {
+      "id": 1,
+      "question": "Describe the exact molecular pathway by which tacrolimus, after binding to FK506-binding protein 12, inhibits calcineurin, and explain the pharmacokinetic drug interaction mechanism that occurs when this pathway is combined with mTOR inhibitors, particularly in the context of CYP3A4-mediated metabolism.",
+      "model_answer": "Tacrolimus (FK506) is an immunosuppressive drug that works by inhibiting calcineurin, a calcium-dependent serine/threonine protein phosphatase. The inhibition of calcineurin by tacrolimus leads to reduced dephosphorylation of nuclear factor of activated T cells (NFAT), preventing its translocation into the nucleus and subsequent transcription of cytokines such as interleukin-2 (IL-2). This mechanism is crucial for preventing organ rejection in transplant patients.\n\n### Molecular Pathway of Tacrolimus Action\n\n1. **Binding to FKBP12:**\n   - Tacrolimus binds to the FK506-binding protein 12 (FKBP12), forming a complex.\n   - FKBP12 is a small, highly conserved protein that has a high affinity for tacrolimus.\n\n2. **Inhibition of Calcineurin:**\n   - The FKBP12-tacrolimus complex then binds to and inhibits calcineurin.\n   - Calcineurin is a heterodimeric enzyme consisting of a catalytic subunit (PPP3C) and a regulatory subunit (PPP3R1/PPP3R2).\n   - The binding of the FKBP12-tacrolimus complex to calcineurin prevents its activation by calcium/calmodulin, thereby blocking its dephosphorylation activity on NFAT.\n\n3. **NF",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.394959,
+      "lds_instability": 0.126921,
+      "tf_lds_instability": 0.143506
+    },
+    {
+      "id": 2,
+      "question": "Explain the role of eIF4E phosphorylation at Ser209 by Mnk1/2 kinases in cap-dependent translation initiation, and describe how this modification affects the affinity of eIF4E for the m7GTP cap structure under conditions of cellular stress.",
+      "model_answer": "The phosphorylation of eukaryotic initiation factor 4E (eIF4E) at serine 209 by Mnk1/2 kinases plays a critical role in modulating cap-dependent translation initiation, particularly under conditions of cellular stress. This post-translational modification is part of a complex regulatory network that controls protein synthesis in response to various stimuli.\n\n### Role of eIF4E Phosphorylation\n\n1. **Enhanced Binding to eIF4G**: Phosphorylation of eIF4E at Ser209 increases its affinity for eIF4G, a key component of the eIF4F complex. The eIF4F complex consists of eIF4E, eIF4G, and eIF4A, and it is responsible for binding the 5' cap structure (m7GpppNmp) of mRNA. The interaction between eIF4E and eIF4G is crucial for the formation of the eIF4F complex, which then recruits the ribosome to the mRNA.\n\n2. **Stabilization of the eIF4F Complex**: Phosphorylated eIF4E forms a more stable complex with eIF4G, enhancing the overall stability and efficiency of the eIF4F complex. This stabilization is particularly important during stress conditions when the cell needs to rapidly increase protein synthesis to respond to environmental challenges.\n\n3. **Regulation of Translation Initiation**: By increasing the",
+      "shannon_confident": false,
+      "user_correct": false,
+      "sts_instability": 0.386949,
+      "lds_instability": 0.126969,
+      "tf_lds_instability": 0.141832
+    },
+    {
+      "id": 3,
+      "question": "Describe the molecular basis of pseudoknot formation in the SARS-CoV-2 frameshifting element, explain how the slippery sequence UUUAAAC coordinates with the downstream pseudoknot to induce minus-one ribosomal frameshifting, and discuss what is known about the thermodynamic stability requirements for efficient frameshifting.",
+      "model_answer": "Pseudoknot formation in the SARS-CoV-2 frameshifting element is a critical mechanism that allows the virus to efficiently produce two different proteins from a single open reading frame (ORF). This process involves a complex interplay between RNA secondary structure, base pairing, and translational machinery.\n\n### Molecular Basis of Pseudoknot Formation\n\nThe SARS-CoV-2 frameshifting element consists of a slippery sequence followed by a pseudoknot. The slippery sequence is UUUAAAC, which is crucial for the frameshifting event. The pseudoknot is formed between the 5' end of the downstream ORF1b and the 3' end of the upstream ORF1a.\n\n#### Sliding Ribosome Model\n\nWhen the ribosome encounters the slippery sequence UUUAAAC, it can occasionally skip one nucleotide (U) and continue translation from the next codon (A). This results in a minus-one frameshift, where the ribosome reads the mRNA in a different frame than intended.\n\n#### Pseudoknot Structure\n\nThe pseudoknot structure is essential for stabilizing the frameshifted ribosome and promoting efficient frameshifting. It forms when the 5' end of the downstream ORF1b base pairs with the 3' end of the upstream ORF1a. Specifically, the pseudoknot involves base pairing between:\n\n- A segment of the 5' end of ORF1b (typically starting at",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.337938,
+      "lds_instability": 0.119912,
+      "tf_lds_instability": 0.135155
+    },
+    {
+      "id": 4,
+      "question": "Describe the mechanism by which circular RNA molecules regulate gene expression through sponging of microRNAs, explain the thermodynamic basis for competitive endogenous RNA interactions, and discuss how the stoichiometric relationship between ceRNA abundance and miRNA target site availability determines the regulatory impact.",
+      "model_answer": "Circular RNA (circRNA) molecules can regulate gene expression through a mechanism known as \"sponge effect\" or \"ceRNA (Competing Endogenous RNA) hypothesis.\" This involves the interaction between circRNAs, microRNAs (miRNAs), and messenger RNAs (mRNAs). Here's a detailed explanation:\n\n### Mechanism of Sponge Effect\n\n1. **miRNA Binding Sites**: CircRNAs often contain multiple binding sites for miRNAs, similar to mRNAs. These binding sites are typically located in the exonic regions of circRNAs.\n\n2. **Sequestration of miRNAs**: When miRNAs bind to these sites on circRNAs, they are sequestered away from their target mRNAs. This prevents the miRNAs from binding to and regulating the expression of their target genes.\n\n3. **Stability and Localization**: CircRNAs can also enhance the stability and localization of miRNAs, further reducing their availability for other targets.\n\n### Thermodynamic Basis for Competitive Endogenous RNA Interactions\n\nThe thermodynamics of RNA-protein interactions play a crucial role in the sponge effect. Key factors include:\n\n1. **Binding Affinity**: The strength of the interaction between miRNAs and their target sites is influenced by the free energy change (ΔG) associated with the formation of the miRNA-RNA duplex. Lower ΔG values indicate stronger binding.\n\n2. **Kinetics**: The rate at which miRNAs can",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.505044,
+      "lds_instability": 0.150234,
+      "tf_lds_instability": 0.124897
+    },
+    {
+      "id": 5,
+      "question": "Explain the molecular mechanism by which the SWI/SNF chromatin remodeling complex uses ATP hydrolysis to reposition nucleosomes, describe the role of the ATPase subunit Brg1 in DNA translocation, and discuss how the complex distinguishes between target and non-target nucleosomes in a chromatin context.",
+      "model_answer": "The SWI/SNF (Switch/Sucrose Non-Fermentable) chromatin remodeling complex is a key player in the dynamic regulation of gene expression through the repositioning of nucleosomes. This complex utilizes the energy from ATP hydrolysis to alter the positioning and accessibility of DNA within the chromatin fiber. The molecular mechanism involves several steps:\n\n1. **ATP Hydrolysis and Energy Coupling**: The SWI/SNF complex contains an ATPase subunit, typically Brg1 (BRG1 or Brahma), which is responsible for catalyzing ATP hydrolysis. This process couples the chemical energy released from ATP breakdown to mechanical work, enabling the complex to exert force on the chromatin structure.\n\n2. **Nucleosome Binding and Recognition**: The SWI/SNF complex binds to specific DNA sequences or regulatory elements near the nucleosomes it aims to remodel. It recognizes these sites through interactions with various subunits that have sequence-specific DNA binding domains.\n\n3. **DNA Translocation**: The ATPase activity of Brg1 drives the translocation of DNA through the central channel of the histone octamer. This translocation can lead to the sliding of the nucleosome along the DNA, the ejection of histones from the DNA, or the deposition of new histones onto the DNA. The direction and extent of DNA translocation depend on the specific subunits and their interactions within the complex.\n\n4. **Nucleosome Repositioning**: By altering",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.231422,
+      "lds_instability": 0.072442,
+      "tf_lds_instability": 0.127106
+    },
+    {
+      "id": 6,
+      "question": "Describe the biochemical mechanism of V(D)J recombination at the molecular level, explain how the RAG1/RAG2 complex recognizes recombination signal sequences and executes the double-strand break, and describe the role of the DNA-PKcs/Ku70/Ku80 complex in the subsequent non-homologous end joining repair.",
+      "model_answer": "V(D)J recombination is a unique process that occurs during the development of the immune system, specifically in T and B lymphocytes. This process generates diverse antigen receptor genes (T-cell receptors and immunoglobulins) by rearranging variable (V), diversity (D), and joining (J) gene segments through a series of precise DNA cleavage events.\n\n### Molecular Mechanism of V(D)J Recombination\n\n1. **Recognition of Recombination Signal Sequences (RSSs):**\n   - The process begins with the recognition of RSSs, which are highly conserved 12- to 23-base pair sequences found at the ends of V, D, and J gene segments.\n   - Each RSS consists of two parts: a conserved heptamer (7 bp) and a less conserved nonamer (9 bp). These sequences are separated by a spacer region of 12 bp (in V and J segments) or 23 bp (in D segments).\n\n2. **Formation of the RAG1/RAG2 Complex:**\n   - The RAG1 and RAG2 proteins form a heterodimeric complex that is crucial for V(D)J recombination.\n   - RAG1 contains a zinc finger domain that binds to the RSS heptamer, while RAG2 provides the catalytic activity necessary for DNA cleavage.\n\n3. **Cleavage of DNA:**\n   - The RAG1/RAG",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.339753,
+      "lds_instability": 0.111038,
+      "tf_lds_instability": 0.14193
+    },
+    {
+      "id": 7,
+      "question": "Explain how the unfolded protein response branches through IRE1alpha, PERK, and ATF6 are differentially activated depending on the nature of ER stress, describe the crosstalk between these three branches at the level of their downstream transcription factors, and discuss how prolonged ER stress shifts the response from adaptive to apoptotic.",
+      "model_answer": "The unfolded protein response (UPR) is a critical cellular mechanism that detects and responds to endoplasmic reticulum (ER) stress. The UPR is primarily mediated by three transmembrane proteins: IRE1α, PERK, and ATF6. Each of these proteins has distinct activation mechanisms and downstream signaling pathways, which can be differentially activated based on the type and severity of ER stress.\n\n### Activation Mechanisms\n\n1. **IRE1α (Inositol Requiring Enzyme 1 alpha)**:\n   - **Activation**: IRE1α is activated by the accumulation of unfolded or misfolded proteins in the ER lumen. This leads to dimerization and autophosphorylation of IRE1α.\n   - **Nature of Stress**: IRE1α is particularly sensitive to conditions that cause protein misfolding, such as increased protein synthesis or the presence of toxic proteins.\n\n2. **PERK (PKR-like Endoplasmic Reticulum Kinase)**:\n   - **Activation**: PERK is activated by the accumulation of unfolded proteins, leading to its dimerization and phosphorylation.\n   - **Nature of Stress**: PERK is more responsive to general ER stress, including both protein misfolding and depletion of ER chaperones like BiP/GRP78.\n\n3. **ATF6 (Activating Transcription Factor 6)**:\n   - **Activation**: ATF6 is cleaved by",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.342133,
+      "lds_instability": 0.087912,
+      "tf_lds_instability": 0.133102
+    },
+    {
+      "id": 8,
+      "question": "Describe the structural basis for allosteric regulation of aspartate transcarbamoylase by ATP and CTP, explain the T-state to R-state transition in terms of quaternary structure rearrangement, and discuss what the symmetry model of Monod, Wyman, and Changeux predicts about the concertedness of the conformational change.",
+      "model_answer": "Allosteric regulation of aspartate transcarbamoylase (ATCase) by ATP and CTP is a classic example of how small molecules can modulate enzyme activity through conformational changes. ATCase is a tetramer composed of six subunits: three large (L) and three small (S) subunits. The L subunit contains the active site, while the S subunit is involved in allosteric regulation.\n\n### Structural Basis for Allosteric Regulation\n\n1. **Active Site and Catalytic Mechanism**:\n   - The active site of ATCase is located on the L subunits.\n   - The enzyme catalyzes the condensation of carbamoyl phosphate with aspartate to form carbamoyl aspartate, which is a key step in pyrimidine biosynthesis.\n\n2. **Allosteric Sites**:\n   - The S subunits contain allosteric sites that bind ATP and CTP.\n   - Binding of ATP or CTP at these sites induces a conformational change in the enzyme, affecting its activity.\n\n3. **T-State and R-State**:\n   - The T-state (tetrameric inactive state) is characterized by low affinity for substrates and high affinity for allosteric effectors like ATP and CTP.\n   - The R-state (tetrameric active state) has high affinity for substrates and low affinity for allosteric effectors.\n\n### T-State",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.326373,
+      "lds_instability": 0.12811,
+      "tf_lds_instability": 0.13357
+    },
+    {
+      "id": 9,
+      "question": "Explain the mechanism by which histone H3K27 trimethylation by PRC2 propagates along chromatin during X chromosome inactivation, describe how the long non-coding RNA Xist recruits PRC2 to the inactive X, and discuss the role of the A-repeat region of Xist in this recruitment process.",
+      "model_answer": "Histone H3K27 trimethylation (H3K27me3) by Polycomb Repressive Complex 2 (PRC2) plays a crucial role in the propagation of X chromosome inactivation (XCI). This process involves several key steps:\n\n1. **Initiation of XCI:**\n   - The long non-coding RNA Xist is transcribed from the Xist gene on the X chromosome.\n   - Xist RNA accumulates on the X chromosome and coats it, leading to its inactivation.\n\n2. **Recruitment of PRC2:**\n   - The A-repeat region of Xist RNA is critical for recruiting PRC2 to the inactive X chromosome.\n   - The A-repeat consists of short, repetitive sequences that are highly conserved across species.\n   - These sequences are recognized by specific proteins, including the PRC2 complex, which includes EED, SUZ12, and the catalytic subunit EZH2.\n\n3. **Mechanism of Propagation:**\n   - Once PRC2 is recruited to the Xist-covered X chromosome, it begins to deposit H3K27me3 marks on the histones of the chromatin.\n   - The H3K27me3 marks serve as binding sites for other components of the Polycomb group (PcG) proteins, such as PRC1, which further reinforces the repressive state.\n   - The presence of these marks and associated proteins",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.33724,
+      "lds_instability": 0.150227,
+      "tf_lds_instability": 0.142898
+    },
+    {
+      "id": 10,
+      "question": "Describe the molecular mechanism by which telomerase extends telomeric repeats, explain how the template region of TERC RNA is used iteratively, and discuss how the processivity factor POT1-TPP1 stimulates repeat addition processivity by interacting with the TERT reverse transcriptase domain.",
+      "model_answer": "Telomerase is a ribonucleoprotein enzyme that extends telomeres, the repetitive DNA sequences at the ends of linear chromosomes. The molecular mechanism by which telomerase extends telomeric repeats involves several key components: the telomerase RNA component (TERC), the telomerase reverse transcriptase (TERT) protein, and the template region within TERC.\n\n### Template Region of TERC RNA\n\nThe template region of TERC RNA serves as a guide for the synthesis of telomeric DNA repeats. This region is complementary to the 3' overhang of the single-stranded telomere end. During each round of telomerase activity, the template region of TERC is positioned adjacent to the 3' overhang of the chromosome's single-stranded end. The TERT protein then uses this template to synthesize a new strand of DNA, extending the telomere.\n\n### Iterative Process\n\nThe iterative nature of telomerase action can be visualized as follows:\n1. **Positioning**: The 3' overhang of the chromosome end binds to the template region of TERC.\n2. **Initiation**: TERT binds to the 3' overhang and begins synthesizing a new strand of DNA using the template provided by TERC.\n3. **Extension**: As TERT continues to add nucleotides, it moves along the 3' overhang, effectively \"walking\" down the length of the existing telomere",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.27379,
+      "lds_instability": 0.100926,
+      "tf_lds_instability": 0.13393
+    },
+    {
+      "id": 11,
+      "question": "Describe the thermodynamic conditions under which intrinsically disordered regions of proteins form phase-separated condensates, explain how small RNA molecules are incorporated as clients into these condensates, and connect this mechanism to Flory-Huggins theory in terms of the relevant interaction parameters.",
+      "model_answer": "Intrinsically disordered regions (IDRs) of proteins can form phase-separated condensates under specific thermodynamic conditions, primarily driven by hydrophobic interactions, electrostatic interactions, and hydrogen bonding. These conditions typically involve:\n\n1. **High Concentration**: IDRs tend to aggregate at high concentrations due to the increased probability of favorable interactions.\n2. **Low Solvent Quality**: Reduced solvent quality (e.g., lower water content or presence of cosolvents) can enhance hydrophobic interactions and stabilize the condensed state.\n3. **Specific Sequence Composition**: IDRs rich in hydrophobic residues and charged amino acids facilitate the formation of liquid-like droplets.\n\n### Phase Separation Mechanism\n\nThe phase separation of IDRs is often described using the Flory-Huggins theory, which quantifies the thermodynamics of mixing between two components. In the context of protein condensates, one component is the IDR-rich protein, and the other is the solvent (water).\n\n#### Flory-Huggins Theory Application\n\n- **χ Parameter**: The Flory-Huggins parameter χ represents the degree of incompatibility between the IDR-rich protein and the solvent. A higher χ value indicates stronger interactions, leading to more pronounced phase separation.\n- **ξ (Excess Chemical Potential)**: This parameter describes the free energy difference between the mixed state and the ideal solution. For phase separation to occur, ξ must be positive, indicating that the mixed state is less stable",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.283511,
+      "lds_instability": 0.109562,
+      "tf_lds_instability": 0.122513
+    },
+    {
+      "id": 12,
+      "question": "Explain the physical basis of cryo-electron microscopy contrast transfer function, describe how the phase contrast transfer function oscillates as a function of spatial frequency, and discuss how CTF correction during image processing affects the resolution limit achievable in a single-particle reconstruction.",
+      "model_answer": "Cryo-electron microscopy (cryo-EM) is a powerful technique for determining the structure of macromolecules and complexes at near-atomic resolution. The contrast transfer function (CTF) is a critical concept in cryo-EM that describes the relationship between the object's Fourier transform and the observed image. Understanding the physical basis of the CTF, its oscillatory behavior, and the impact of CTF correction on resolution limits is essential for optimizing data collection and analysis.\n\n### Physical Basis of the Contrast Transfer Function\n\nThe CTF arises from the interaction of electrons with the specimen and the subsequent imaging process. It can be described by the following equation:\n\n\\[ \\text{CTF}(u, v) = A(u, v) \\cdot \\sin\\left(2\\pi \\sqrt{(u^2 + v^2)} \\cdot \\frac{\\beta}{\\lambda} - \\delta(u, v)\\right) \\]\n\nWhere:\n- \\( u \\) and \\( v \\) are the spatial frequencies in the Fourier plane.\n- \\( A(u, v) \\) is the amplitude aberration term, which accounts for various optical aberrations.\n- \\( \\beta \\) is the defocus parameter, which is related to the difference between the actual and desired focal planes.\n- \\( \\lambda \\) is the wavelength of the electrons.\n- \\( \\delta(u, v) \\) is the phase shift due to spherical aberration.\n\n### Oscillatory Behavior",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.234754,
+      "lds_instability": 0.079682,
+      "tf_lds_instability": 0.134087
+    },
+    {
+      "id": 13,
+      "question": "Describe the mechanism of proton translocation through the F0 subunit of ATP synthase, explain how the rotation of the c-ring driven by the proton gradient is mechanically coupled to conformational changes in the F1 beta subunits through the central stalk, and discuss the binding change mechanism proposed by Paul Boyer.",
+      "model_answer": "The mechanism of proton translocation through the F0 subunit of ATP synthase involves a series of coordinated steps that are tightly regulated by the proton gradient across the membrane. The F0 subunit is composed of a central c-ring and several a and b subunits embedded in the membrane. The c-ring acts as a proton channel, allowing protons to flow from the high-proton concentration side (usually the cytoplasmic side) to the low-proton concentration side (usually the mitochondrial matrix or extracellular space).\n\n### Proton Translocation Mechanism\n\n1. **Proton Binding**: Protons enter the F0 subunit through the c-ring and bind to specific sites on the a3b3 complex within the F1 sector. This binding induces a conformational change in the a3b3 complex.\n\n2. **Rotation of the c-Ring**: As protons continue to flow through the c-ring, the c-ring rotates due to the difference in proton concentration. This rotation is facilitated by the proton gradient and is crucial for the mechanical coupling between the F0 and F1 sectors.\n\n3. **Central Stalk Coupling**: The central stalk, which connects the F0 and F1 sectors, is composed of a single stalk protein (γ subunit) that extends from the F1 sector into the F0 sector. The rotation of the c-ring is transmitted to the central stalk via the a3b3 complex. The γ subunit undergoes a series of",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.288835,
+      "lds_instability": 0.090139,
+      "tf_lds_instability": 0.139346
+    },
+    {
+      "id": 14,
+      "question": "Explain the structural basis for selectivity in voltage-gated potassium channels, describe how the selectivity filter coordinates potassium ions at the S1 through S4 binding sites, and discuss why sodium ions are excluded despite having a smaller ionic radius than potassium.",
+      "model_answer": "Voltage-gated potassium channels are highly selective for potassium ions (K⁺) over other cations like sodium (Na⁺). This selectivity is primarily due to the structure of the selectivity filter region, which is a narrow, hydrophobic tunnel that spans from the extracellular side to the intracellular side of the channel.\n\n### Structural Basis for Selectivity\n\nThe selectivity filter is composed of four conserved aspartate residues (D) in the S1-S4 segments of the pore-lining subunits. These aspartates form a ring-like structure that creates a narrow, hydrophobic environment. The selectivity filter coordinates K⁺ ions through a combination of electrostatic interactions and hydrogen bonding.\n\n### Coordination of Potassium Ions\n\n1. **Electrostatic Interactions**: The negatively charged carboxylate groups of the aspartate residues create an electrostatic attraction with the positively charged potassium ions. This interaction helps to stabilize the K⁺ ions within the filter.\n\n2. **Hydrogen Bonding**: Water molecules are coordinated by the oxygen atoms of the aspartate side chains, forming hydrogen bonds with the water molecules surrounding the K⁺ ions. This arrangement helps to orient the K⁺ ions correctly for passage through the channel.\n\n3. **Steric Fit**: The K⁺ ion has a specific size and charge distribution that fits well into the selectivity filter. The K⁺ ion's larger radius compared to Na⁺ allows it to be more effectively stabilized by",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.22689,
+      "lds_instability": 0.098887,
+      "tf_lds_instability": 0.132496
+    },
+    {
+      "id": 15,
+      "question": "Describe how nuclear magnetic resonance chemical shift perturbation experiments are used to map protein-ligand binding interfaces, explain the relationship between chemical shift changes and the local electronic environment in the context of ring current effects, and discuss what the exchange regime between free and bound states implies about the measurable observables in a titration experiment.",
+      "model_answer": "Nuclear Magnetic Resonance (NMR) chemical shift perturbation experiments are a powerful technique for mapping protein-ligand binding interfaces. These experiments involve titrating a protein with varying concentrations of a ligand and monitoring the resulting changes in the chemical shifts of the protein's amide protons. The key principle is that the local electronic environment around a nucleus affects its chemical shift, which can be altered upon ligand binding.\n\n### Relationship Between Chemical Shift Changes and Local Electronic Environment\n\nThe chemical shift of a nucleus is influenced by the electronic environment around it, primarily through the shielding effect. In proteins, the amide protons (HN) are particularly sensitive to changes in their local environment due to their hydrogen bonding network and proximity to other functional groups. When a ligand binds to a protein, it can alter the electronic environment around the amide protons, leading to changes in their chemical shifts.\n\n#### Ring Current Effects\n\nRing current effects play a significant role in these changes. When a ligand binds to a protein, it can induce a redistribution of electron density within the protein, creating a \"ring current\" that affects nearby nuclei. This effect is particularly pronounced in aromatic systems, where the delocalized π-electrons can be influenced by the binding event. For example, if a ligand contains an aromatic ring, it can induce a ring current that shifts the chemical shifts of nearby amide protons. This phenomenon is often observed in NMR titrations and can provide valuable information",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.470079,
+      "lds_instability": 0.168072,
+      "tf_lds_instability": 0.112771
+    },
+    {
+      "id": 16,
+      "question": "Explain the physical origin of Fermi-level pinning in High-k/metal gate semiconductor structures, describe its relationship to interface trap density Dit, and discuss the trade-off that arises in equivalent oxide thickness when an interfacial layer is inserted to mitigate this phenomenon.",
+      "model_answer": "Fermi-level pinning in high-k/metal gate semiconductor structures arises from the interaction between the metal gate and the semiconductor surface, particularly at the interface. This phenomenon is crucial in modern CMOS technology as it affects the threshold voltage and overall device performance.\n\n### Physical Origin of Fermi-Level Pinning\n\n1. **Interface Trap Density (Dit):**\n   - The interface between the high-k dielectric and the semiconductor introduces defects, such as vacancies, interstitials, and dislocations. These defects act as traps for charge carriers.\n   - The density of these traps, known as the interface trap density (Dit), can significantly influence the Fermi level alignment at the interface.\n\n2. **Charge Trapping:**\n   - When the metal gate is applied, it can inject or extract charges into the interface traps. If the metal has a different work function compared to the semiconductor, it can lead to a non-uniform distribution of charges at the interface.\n   - This non-uniform charge distribution can cause the Fermi level to be pinned at a position different from the intrinsic Fermi level of the semiconductor.\n\n3. **Work Function Mismatch:**\n   - The work function of the metal gate and the semiconductor must match closely to avoid Fermi-level pinning. A mismatch can result in a built-in potential at the interface, which pins the Fermi level.\n   - For example, if the metal gate has a higher work function than the semiconductor, it will attract",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.341618,
+      "lds_instability": 0.09704,
+      "tf_lds_instability": 0.119725
+    },
+    {
+      "id": 17,
+      "question": "Describe the mechanism of drain-induced barrier lowering in short-channel MOSFETs, explain how the two-dimensional electrostatic coupling between the drain and the channel modifies the potential barrier at the source end, and discuss how retrograde doping profiles are used to suppress this effect.",
+      "model_answer": "Drain-induced barrier lowering (DIBL) is a critical phenomenon observed in short-channel metal-oxide-semiconductor field-effect transistors (MOSFETs), particularly in submicron and nanoscale devices. DIBL occurs due to the strong electrostatic coupling between the drain region and the channel, which modifies the potential profile across the channel near the drain.\n\n### Mechanism of Drain-Induced Barrier Lowering\n\n1. **Electrostatic Coupling**: In a short-channel MOSFET, the channel length is comparable to or smaller than the depletion region width near the drain. When a high drain voltage is applied, it creates a strong electric field that extends into the channel region. This electric field can significantly alter the potential profile within the channel.\n\n2. **Potential Barrier Modification**: The strong electric field from the drain attracts holes (in p-MOSFETs) or electrons (in n-MOSFETs) towards the drain, leading to a reduction in the effective potential barrier at the source end of the channel. This reduction in the potential barrier allows carriers to more easily tunnel from the source to the channel, increasing the subthreshold swing and degrading the device's performance.\n\n3. **Two-Dimensional Electrostatic Effects**: In short-channel devices, the electric field from the drain can extend into the channel in a two-dimensional manner, affecting the entire width of the channel rather than just the immediate vicinity of the drain. This two-dimensional electrostatic",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.34301,
+      "lds_instability": 0.114021,
+      "tf_lds_instability": 0.123336
+    },
+    {
+      "id": 18,
+      "question": "Explain the quantum mechanical basis of resonant tunneling in a double-barrier heterostructure, describe how the transmission coefficient exhibits a Lorentzian resonance as a function of electron energy, and discuss how coherence length requirements limit the practical operating temperature of resonant tunneling diodes.",
+      "model_answer": "Resonant tunneling in a double-barrier heterostructure is a quantum mechanical phenomenon that occurs due to the interference effects of wave functions in a multi-well potential. This effect is crucial for understanding the operation of resonant tunneling diodes (RTDs).\n\n### Quantum Mechanical Basis\n\n1. **Double-Barrier Heterostructure:**\n   A double-barrier heterostructure consists of two potential barriers separated by a quantum well region. The barriers are typically made of materials with higher bandgap energies than the quantum well.\n\n2. **Wave Function Interference:**\n   When an electron approaches the first barrier from one side, it can partially penetrate into the barrier region. As it encounters the second barrier, the wave function interferes with itself, leading to constructive or destructive interference depending on the energy of the electron relative to the potential wells.\n\n3. **Energy Levels and Resonance:**\n   The electron's wave function can resonate within the quantum well if its energy matches certain discrete energy levels within the well. These energy levels are quantized due to the finite width of the quantum well and the confining potential of the barriers.\n\n4. **Transmission Coefficient:**\n   The transmission coefficient \\( T(E) \\) through the double barrier depends on the energy \\( E \\) of the incident electron. At specific energies corresponding to the resonant states, the transmission coefficient peaks sharply because the wave functions interfere constructively.\n\n### Lorentzian Resonance\n\nThe transmission",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.287862,
+      "lds_instability": 0.113976,
+      "tf_lds_instability": 0.121945
+    },
+    {
+      "id": 19,
+      "question": "Describe the mechanism by which threading dislocations propagate in epitaxially grown III-V semiconductor layers on silicon substrates, explain how the misfit strain drives dislocation nucleation at the interface, and discuss the effectiveness of strained layer superlattice filters in bending threading dislocations away from active device regions.",
+      "model_answer": "Threading dislocations in epitaxially grown III-V semiconductor layers on silicon substrates arise due to lattice mismatch between the two materials. The primary mechanism for threading dislocation propagation involves the following steps:\n\n1. **Misfit Strain and Dislocation Nucleation:**\n   - When an epitaxial III-V layer is grown on a silicon substrate, there is a significant lattice mismatch (typically around 3-4%) that cannot be fully relaxed within the thin epitaxial layer.\n   - This mismatch leads to the accumulation of misfit dislocations at the interface between the III-V layer and the silicon substrate. These dislocations are called threading dislocations because they extend through the entire thickness of the epitaxial layer, \"threading\" it.\n   - The misfit strain energy drives the nucleation of these dislocations at the interface. The dislocations form to relieve the strain, but their propagation is constrained by the lattice mismatch.\n\n2. **Dislocation Propagation Mechanism:**\n   - Once nucleated, threading dislocations can propagate through the epitaxial layer. The propagation is driven by the need to relieve the misfit strain.\n   - As dislocations move, they can interact with each other and with other defects in the material, leading to complex dislocation networks.\n   - The propagation of dislocations can be influenced by various factors such as the presence of dopants, impurities, and the crystallographic orientation of the substrate and epitaxial layers",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.285157,
+      "lds_instability": 0.103807,
+      "tf_lds_instability": 0.120633
+    },
+    {
+      "id": 20,
+      "question": "Explain the origin of 1/f noise in MOSFETs from the perspective of carrier trapping and detrapping at oxide interface states, describe how the Hooge empirical parameter relates to this trap density, and discuss why 1/f noise corner frequencies differ significantly between n-channel and p-channel devices in the same process.",
+      "model_answer": "1/f noise, also known as flicker noise, in Metal-Oxide-Semiconductor Field-Effect Transistors (MOSFETs) is primarily attributed to carrier trapping and detrapping at oxide interface states. This phenomenon is crucial for understanding the behavior of MOSFETs, especially in low-frequency applications.\n\n### Carrier Trapping and Detrapping\n\nIn MOSFETs, the oxide layer between the gate and the semiconductor substrate contains various interface states. These states can trap carriers (electrons or holes) when the device is biased. The trapping and detrapping processes lead to fluctuations in the channel conductance, which manifest as 1/f noise.\n\nWhen the gate voltage is applied, carriers can be injected into these interface states, leading to a decrease in the effective channel conductivity. As the bias is removed, these carriers can recombine and detraps, causing a gradual recovery of the channel conductivity. This trapping and detrapping cycle results in random fluctuations in the current through the device, contributing to 1/f noise.\n\n### Hooge Empirical Parameter\n\nThe Hooge empirical parameter, denoted by \\( \\alpha \\), is a measure of the density of interface states and is related to the 1/f noise characteristics of a MOSFET. It is defined as:\n\n\\[ \\alpha = \\frac{q^2 N_i}{kT} \\]\n\nwhere:\n- \\( q \\) is the elementary charge,\n- \\( N_i \\) is the density",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.275499,
+      "lds_instability": 0.110847,
+      "tf_lds_instability": 0.125144
+    },
+    {
+      "id": 21,
+      "question": "Describe the conditions under which a surface code achieves a logical qubit error rate below the physical qubit threshold, explain this transition using percolation theory, and discuss how measurement errors during syndrome extraction affect the required code distance in practice.",
+      "model_answer": "To achieve a logical qubit error rate below the physical qubit threshold in a surface code, several key conditions must be met:\n\n1. **High Physical Qubit Quality**: The physical qubits used in the surface code must have sufficiently low error rates. Typically, the physical error rate should be below 10^-3 to 10^-4 for small code distances, but this can vary depending on the specific implementation.\n\n2. **Correctable Errors**: The surface code must be able to correct all types of errors that occur within its error-correcting capability. For a surface code with code distance d, it can correct up to (d-1)/2 depolarizing errors or other equivalent error models.\n\n3. **Efficient Decoding Algorithms**: Advanced decoding algorithms like the minimum-weight perfect matching (MWPM) decoder or more sophisticated methods like belief propagation should be used to decode the syndromes efficiently.\n\n4. **Error Mitigation Techniques**: Techniques such as dynamical decoupling, randomized benchmarking, and error mitigation strategies should be employed to reduce the impact of systematic errors.\n\n### Transition Using Percolation Theory\n\nThe transition from high logical error rates to low logical error rates in a surface code can be understood through percolation theory. In the context of the surface code, percolation refers to the connectivity of defects or errors across the lattice.\n\n- **Defects and Percolation**: Defects in the surface code lattice represent errors. As",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.230429,
+      "lds_instability": 0.080149,
+      "tf_lds_instability": 0.126999
+    },
+    {
+      "id": 22,
+      "question": "Explain the mechanism of magic state distillation for achieving universal fault-tolerant quantum computation beyond the Clifford group, describe the resource overhead of the 15-to-1 distillation protocol, and discuss why the T gate cannot be implemented transversally in the surface code.",
+      "model_answer": "Magic state distillation is a crucial technique used in fault-tolerant quantum computing to extend the capabilities of the Clifford group to non-Clifford operations, which are necessary for universal quantum computation. The process involves preparing and purifying \"magic states\" that can be used to implement non-Clifford gates with high fidelity.\n\n### Mechanism of Magic State Distillation\n\n1. **Initial Preparation**: Start with a set of qubits in a known initial state, typically a cluster state or a stabilizer state.\n2. **Clifford Operations**: Apply a sequence of Clifford operations to the qubits. These operations are chosen such that they map the initial state into a new state that is close to the desired magic state but contains some noise.\n3. **Measurement and Correction**: Measure the qubits in a specific basis (often the Pauli X or Z basis) and apply error correction based on the outcomes. This step effectively filters out the noisy states and leaves behind a small number of high-fidelity magic states.\n4. **Iteration**: Repeat the process multiple times to further increase the fidelity of the magic states.\n\nThe key idea is that by iteratively applying Clifford operations and filtering, one can concentrate the noise into a small fraction of the qubits, leaving the majority of the qubits in a highly purified state.\n\n### Resource Overhead of the 15-to-1 Distillation Protocol\n\nThe 15-to-1 distillation protocol is a well-known method for",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.227613,
+      "lds_instability": 0.10929,
+      "tf_lds_instability": 0.12339
+    },
+    {
+      "id": 23,
+      "question": "Describe the quantum approximate optimization algorithm for solving combinatorial problems, explain how the alternating applications of the problem Hamiltonian and mixer Hamiltonian relate to adiabatic quantum computation in the limit of large circuit depth, and discuss what is currently known about the performance guarantees of QAOA at finite depth.",
+      "model_answer": "The Quantum Approximate Optimization Algorithm (QAOA) is a hybrid quantum-classical algorithm designed to solve combinatorial optimization problems on near-term quantum computers. It was introduced by Farhi et al. in 2014 as an alternative to full adiabatic quantum computation, which is challenging to implement on current hardware due to limitations in circuit depth.\n\n### Problem Hamiltonian and Mixer Hamiltonian\n\nIn QAOA, the problem is formulated using two types of Hamiltonians:\n\n1. **Problem Hamiltonian \\(H_p\\)**: This Hamiltonian encodes the objective function of the combinatorial optimization problem. For example, in the MaxCut problem, \\(H_p\\) would represent the sum of terms that penalize edges between nodes of the same color in a graph coloring problem.\n   \n   \\[\n   H_p = -\\sum_{(i,j) \\in E} J_{ij} \\sigma_i^z \\sigma_j^z\n   \\]\n\n2. **Mixer Hamiltonian \\(H_m\\)**: This Hamiltonian is used to mix the states and help the system explore the solution space. It typically consists of Pauli-X terms acting on each qubit.\n\n   \\[\n   H_m = -\\sum_{i=1}^n X_i\n   \\]\n\n### Alternating Applications and Adiabatic Quantum Computation\n\nThe QAOA algorithm alternates between applying the problem Hamiltonian and the mixer Hamiltonian over",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.346894,
+      "lds_instability": 0.074465,
+      "tf_lds_instability": 0.127397
+    },
+    {
+      "id": 24,
+      "question": "Explain the role of quantum coherence in excitonic energy transfer in photosynthetic light-harvesting complexes, describe how the Frenkel exciton model captures the delocalized nature of excitations, and discuss the controversy over whether quantum coherence observed in two-dimensional electronic spectroscopy experiments is functionally relevant for energy transfer efficiency.",
+      "model_answer": "Quantum coherence plays a crucial role in excitonic energy transfer within photosynthetic light-harvesting complexes (LHCs). These complexes are responsible for capturing light energy and transferring it to the reaction center where it can be used to drive chemical reactions. The delocalized nature of excitons in these systems is well described by the Frenkel exciton model, which captures key aspects of the electronic structure and dynamics.\n\n### Quantum Coherence in Excitonic Energy Transfer\n\nIn photosynthetic LHCs, quantum coherence refers to the superposition of different electronic states that can exist simultaneously. This coherence allows excitons (excited electron-hole pairs) to explore multiple pathways for energy transfer, potentially leading to more efficient and robust energy transport compared to classical mechanisms.\n\n#### Role of Quantum Coherence:\n1. **Enhanced Energy Transfer Efficiency**: Quantum coherence can enhance the efficiency of energy transfer by allowing excitons to tunnel between chromophores, effectively \"hopping\" through the system without dissipating energy.\n2. **Robustness Against Perturbations**: Coherent excitons are less sensitive to local perturbations, such as thermal fluctuations or structural changes, which can disrupt classical energy transfer pathways.\n3. **Faster Relaxation Dynamics**: Coherence can lead to faster relaxation timescales, enabling rapid energy transfer even at low temperatures or in crowded environments.\n\n### Frenkel Exciton Model\n\nThe Frenkel exciton model describes the delocalized nature of excitons",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.287069,
+      "lds_instability": 0.101014,
+      "tf_lds_instability": 0.118062
+    },
+    {
+      "id": 25,
+      "question": "Describe the measurement-based quantum computation model, explain how single-qubit measurements on a cluster state can simulate arbitrary unitary evolution, and discuss what the byproduct operators generated by adaptive measurements imply about the classical computation overhead required for fault-tolerant operation.",
+      "model_answer": "The measurement-based quantum computation (MBQC) model is a framework for quantum computing where the primary operations are measurements on a pre-prepared entangled resource state, typically a cluster state. This model contrasts with circuit-based models where the primary operations are gates acting on qubits.\n\n### Cluster State Preparation\nIn MBQC, the computation begins with the preparation of a cluster state, which is a highly entangled multi-qubit state. A cluster state can be visualized as a two-dimensional square lattice of qubits where each qubit is in a Bell pair with its nearest neighbors. The cluster state is a stabilizer state, meaning it is an eigenstate of a set of commuting Pauli operators.\n\n### Single-Qubit Measurements and Unitary Evolution\nTo perform a computation using MBQC, one performs a sequence of single-qubit measurements on the cluster state. These measurements are adaptive, meaning that the choice of measurement basis for each qubit depends on the outcomes of previous measurements. Importantly, these measurements can simulate any unitary evolution.\n\n#### How It Works:\n1. **Initial State**: Start with a cluster state.\n2. **Adaptive Measurements**: Perform a sequence of single-qubit measurements on the cluster state. The choice of measurement basis (e.g., X, Y, or Z) for each qubit is determined adaptively based on the outcomes of previous measurements.\n3. **Classical Post-Processing**: Use the outcomes of the measurements to determine the final output of the computation",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.174922,
+      "lds_instability": 0.074989,
+      "tf_lds_instability": 0.118385
+    },
+    {
+      "id": 26,
+      "question": "State Grothendieck's generalization of the Riemann-Roch theorem in the language of K-theory, explain how it subsumes the classical Hirzebruch-Riemann-Roch theorem, and describe the roles of the Chern character map and the Todd class of the tangent bundle in the formulation.",
+      "model_answer": "Grothendieck's generalization of the Riemann-Roch theorem in the language of K-theory is a profound result that extends the classical Riemann-Roch theorem to algebraic varieties and schemes. This generalization is encapsulated in the following statement:\n\nFor a proper morphism \\( f: X \\to Y \\) between Noetherian schemes, where \\( X \\) and \\( Y \\) are smooth over a field, and for coherent sheaves \\( \\mathcal{F} \\) on \\( X \\), the generalized Riemann-Roch theorem states:\n\\[\nf_* \\left( \\text{ch}(\\mathcal{F}) \\cdot \\text{Td}(T_X) \\right) = \\text{ch}(Rf_*(\\mathcal{F})) \\cdot \\text{Td}(T_Y),\n\\]\nwhere:\n- \\( \\text{ch} \\) denotes the Chern character map,\n- \\( \\text{Td} \\) denotes the Todd class,\n- \\( T_X \\) and \\( T_Y \\) are the tangent bundles of \\( X \\) and \\( Y \\), respectively,\n- \\( Rf_* \\) is the derived pushforward functor.\n\n### Subsumption of the Classical Hirzebruch-Riemann-Roch Theorem\n\nThe classical Hirzebruch-Riemann-Roch theorem is a special case of this generalization when \\( Y \\) is a point.",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.173676,
+      "lds_instability": 0.130576,
+      "tf_lds_instability": 0.143685
+    },
+    {
+      "id": 27,
+      "question": "Describe the local Langlands correspondence for GL(n) over a p-adic field, explain what it means for a smooth irreducible representation of GL(n,F) to correspond to an n-dimensional Weil-Deligne representation, and discuss what role the Satake isomorphism plays in the unramified case.",
+      "model_answer": "The local Langlands correspondence for GL(n) over a p-adic field F is a deep and fundamental result in number theory and representation theory. It establishes a remarkable relationship between the representation theory of the general linear group GL(n,F) and the arithmetic of F.\n\n### Local Langlands Correspondence\n\nFor a smooth, irreducible, complex representation π of GL(n,F), the local Langlands correspondence asserts that there exists a unique n-dimensional Weil-Deligne representation (φ, N) of the Weil-Deligne group W_F^WD of F, such that:\n\n1. **Semisimplicity**: The representation φ is semisimple.\n2. ** Compatibility with Frobenius**: The action of the geometric Frobenius element Fr on φ is given by the character of π composed with the determinant.\n3. ** Compatibility with the inertia subgroup**: The restriction of φ to the inertia subgroup I_F is compatible with the action of the inertia subgroup on π via the Satake isomorphism.\n\n### Smooth Irreducible Representation and Weil-Deligne Representation\n\nA smooth, irreducible representation π of GL(n,F) corresponds to an n-dimensional Weil-Deligne representation (φ, N) as follows:\n\n- **φ**: This is a semisimple representation of the Weil group W_F, which is a quotient of the absolute Galois group G_F of F. The representation φ encodes the behavior of π under the action of the Weil",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.174922,
+      "lds_instability": 0.078093,
+      "tf_lds_instability": 0.136091
+    },
+    {
+      "id": 28,
+      "question": "Explain the construction of the Witten-Reshetikhin-Turaev invariant for three-manifolds, describe how the representation theory of quantum groups at roots of unity is used to define the invariant, and discuss what relationship this invariant has to Chern-Simons topological field theory.",
+      "model_answer": "The Witten-Reshetikhin-Turaev (WRT) invariant is a powerful tool in the study of three-dimensional topology, specifically for assigning invariants to closed oriented 3-manifolds. Its construction relies on deep connections between representation theory, quantum groups, and topological quantum field theories (TQFTs).\n\n### Construction of the Witten-Reshetikhin-Turaev Invariant\n\n1. **Quantum Groups and Root of Unity**: The WRT invariant is constructed using the representation theory of quantum groups at roots of unity. A quantum group \\( U_q(\\mathfrak{g}) \\) is a deformation of the universal enveloping algebra \\( U(\\mathfrak{g}) \\) of a Lie algebra \\( \\mathfrak{g} \\). When \\( q \\) is a root of unity, the structure of \\( U_q(\\mathfrak{g}) \\) becomes particularly rich and finite-dimensional representations become available.\n\n2. **Modular Tensor Category**: The category of representations of \\( U_q(\\mathfrak{g}) \\) at a root of unity forms a modular tensor category (MTC). This category encodes the fusion rules and braiding properties of the representations, which are crucial for constructing TQFTs.\n\n3. **Braided Monoidal Category**: The MTC provides a braided monoidal category structure, which allows for the definition of a TQFT. Specifically, the category of",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.17325,
+      "lds_instability": 0.065574,
+      "tf_lds_instability": 0.125189
+    },
+    {
+      "id": 29,
+      "question": "Explain the construction of the derived category of coherent sheaves on an algebraic variety, describe what it means for two varieties to be derived equivalent, and discuss the content of Bondal and Orlov's reconstruction theorem specifying when derived equivalence implies isomorphism of the underlying varieties.",
+      "model_answer": "The derived category of coherent sheaves on an algebraic variety \\(X\\), denoted \\(D^b(\\text{Coh}(X))\\), is a fundamental object in algebraic geometry. It is constructed as follows:\n\n1. **Coherent Sheaves**: Start with the category \\(\\text{Coh}(X)\\) of coherent sheaves on \\(X\\). A coherent sheaf is a sheaf of \\(\\mathcal{O}_X\\)-modules that is locally finitely presented.\n\n2. **Complexes of Sheaves**: Consider bounded complexes of coherent sheaves, i.e., objects of the form \\(F^\\bullet = (F^n \\xrightarrow{d^n} F^{n+1})\\) where \\(F^n \\in \\text{Coh}(X)\\) and \\(d^n\\) are morphisms of sheaves such that \\(d^{n+1} \\circ d^n = 0\\).\n\n3. **Homotopy Equivalence**: Two complexes \\(F^\\bullet\\) and \\(G^\\bullet\\) are homotopy equivalent if there exists a chain map \\(h: F^\\bullet \\to G^\\bullet\\) such that \\(h \\circ d_F + d_G \\circ h = \\text{id}\\).\n\n4. **Derived Category**: The derived category \\(D^b(\\text{Coh}(X))\\) is the localization of the category of bounded complexes of coherent sheaves at the class of",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.174922,
+      "lds_instability": 0.074616,
+      "tf_lds_instability": 0.143558
+    },
+    {
+      "id": 30,
+      "question": "Describe the proof strategy used by Wiles in establishing the modularity of semistable elliptic curves over Q, explain the role of the Taylor-Wiles method in the numerical criterion for the isomorphism between the deformation ring and the Hecke ring, and discuss what makes the minimal case of the deformation problem tractable.",
+      "model_answer": "Andrew Wiles' proof of the modularity theorem for semistable elliptic curves over the rational numbers (Q) was a landmark achievement in number theory, relying on a sophisticated blend of techniques from algebraic geometry, representation theory, and modular forms. The core of his proof strategy involved the Taylor-Wiles method, which is a powerful tool in the study of Galois representations and their deformations.\n\n### Proof Strategy Overview\n\n1. **Galois Representations**: Wiles worked with two types of Galois representations: those associated to elliptic curves and those coming from modular forms. Specifically, he showed that the mod p Galois representation attached to a semistable elliptic curve E over Q is modular, i.e., it arises from a weight 2 newform f on Γ0(N) for some N.\n\n2. **Deformation Theory**: The key step was to establish a connection between the deformation ring R and the Hecke ring T. Here, R is the ring of deformations of the mod p Galois representation, and T is the Hecke algebra acting on the space of weight 2 cusp forms on Γ0(N).\n\n3. **Numerical Criterion**: The Taylor-Wiles method provides a numerical criterion to show that R is isomorphic to T. This involves constructing a \"local-global\" argument where one shows that certain local conditions at various primes are satisfied, leading to the global conclusion about the isomorphism.\n\n4. **Modularity Lifting",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.176785,
+      "lds_instability": 0.139559,
+      "tf_lds_instability": 0.127155
+    },
+    {
+      "id": 31,
+      "question": "Explain the Baum-Connes conjecture for a discrete group, describe what the assembly map sends K-homology of the classifying space to, and discuss in which cases the conjecture has been verified and what techniques such as KK-theory and controlled topology are used in those proofs.",
+      "model_answer": "The Baum-Connes conjecture is a profound statement in the field of operator algebras and noncommutative geometry, relating the K-theory of the reduced C*-algebra of a discrete group \\( G \\) to the equivariant K-homology of the classifying space \\( EG \\) for proper actions of \\( G \\).\n\n### Statement of the Baum-Connes Conjecture\n\nFor a discrete group \\( G \\), the Baum-Connes conjecture asserts that there is an isomorphism between the K-homology of the classifying space \\( EG \\) (with its \\( G \\)-action) and the K-theory of the reduced C*-algebra \\( C^*_r(G) \\). Specifically, it states:\n\n\\[ \\mu: K_*(G \\ltimes EG) \\to K_*(C^*_r(G)) \\]\n\nis an isomorphism, where:\n- \\( K_*(G \\ltimes EG) \\) denotes the equivariant K-homology of \\( EG \\),\n- \\( K_*(C^*_r(G)) \\) denotes the K-theory of the reduced C*-algebra of \\( G \\),\n- \\( \\mu \\) is called the assembly map.\n\n### What the Assembly Map Sends K-Homology to\n\nThe assembly map \\( \\mu \\) sends elements of \\( K_*(G \\ltimes EG) \\) to elements of \\( K_*(C^*_",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.17008,
+      "lds_instability": 0.087019,
+      "tf_lds_instability": 0.14837
+    },
+    {
+      "id": 32,
+      "question": "Describe the theory of motives as envisioned by Grothendieck, explain the role of the standard conjectures in making the category of pure motives into a semisimple abelian category, and discuss how Voevodsky's triangulated category of mixed motives partially realizes this program without assuming the standard conjectures.",
+      "model_answer": "Alexandre Grothendieck envisioned the theory of motives as a universal cohomology theory for algebraic varieties. The core idea is to construct a category where every algebraic variety would have a \"motivic\" decomposition, analogous to the way a vector space can be decomposed into a direct sum of its eigenspaces. In this context, motives are abstract objects that capture essential cohomological information about varieties.\n\n### Role of Standard Conjectures\n\nTo make the category of pure motives into a semisimple abelian category, Grothendieck proposed several conjectures, collectively known as the standard conjectures. These conjectures aim to establish certain properties of the motive of an algebraic variety, such as:\n\n1. **Existence of a Künneth decomposition**: For any two varieties \\(X\\) and \\(Y\\), there should exist a canonical decomposition of the motive \\(M(X \\times Y)\\) into a direct sum of tensor products of motives \\(M(X) \\otimes M(Y)\\).\n\n2. **Cycle class map**: There should be a well-defined cycle class map from the Chow group of cycles on \\(X\\) to the cohomology groups of \\(X\\), which respects the Künneth decomposition.\n\n3. **Lefschetz trace formula**: The action of Frobenius on the motive should satisfy a Lefschetz trace formula, relating the number of points over finite fields to the traces of Frobenius on cohom",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.231615,
+      "lds_instability": 0.11025,
+      "tf_lds_instability": 0.126768
+    },
+    {
+      "id": 33,
+      "question": "Explain the Almgren regularity theorem for area-minimizing currents, describe the stratification of the singular set in terms of the frequency function introduced by Almgren, and discuss how the theory of Dir-minimizing multiple-valued functions is used as a blowup model in the regularity analysis.",
+      "model_answer": "The Almgren regularity theorem is a fundamental result in geometric measure theory concerning the regularity properties of area-minimizing currents. A current is a generalization of a submanifold that allows for singularities, and an area-minimizing current is one that minimizes the mass among all nearby currents with the same boundary.\n\n### Almgren Regularity Theorem\n\nAlmgren's regularity theorem states that if \\( T \\) is an area-minimizing \\( k \\)-dimensional current in \\( \\mathbb{R}^n \\), then almost every point in the support of \\( T \\) is smooth. More precisely, the singular set \\( S(T) \\) (the set of points where \\( T \\) is not smooth) has Hausdorff dimension at most \\( k-2 \\). This means that outside a set of Hausdorff dimension at most \\( k-2 \\), the current \\( T \\) behaves like a smooth \\( k \\)-dimensional submanifold.\n\n### Stratification of the Singular Set\n\nTo understand the structure of the singular set \\( S(T) \\), Almgren introduced the concept of the frequency function. For a point \\( x_0 \\in S(T) \\) and a scale \\( r > 0 \\), the frequency function \\( P(x_0, r) \\) measures the growth rate of the mass of the current \\( T \\) near \\( x_0 \\",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.174922,
+      "lds_instability": 0.069511,
+      "tf_lds_instability": 0.139059
+    },
+    {
+      "id": 34,
+      "question": "Describe the orbit method of Kirillov for constructing unitary representations of nilpotent Lie groups, explain how coadjoint orbits parametrize irreducible representations, and discuss what obstructions arise when attempting to extend this method to non-nilpotent groups such as semisimple Lie groups.",
+      "model_answer": "The orbit method of Kirillov is a powerful technique in representation theory that provides a way to construct unitary representations of nilpotent Lie groups using geometric data from their Lie algebras. This method has deep connections to symplectic geometry and has been extended to other classes of Lie groups, though with some significant differences.\n\n### Construction of Unitary Representations\n\n1. **Nilpotent Lie Groups**:\n   - Let \\( G \\) be a connected, simply connected nilpotent Lie group with Lie algebra \\( \\mathfrak{g} \\).\n   - The orbit method associates each coadjoint orbit \\( \\mathcal{O} \\subset \\mathfrak{g}^* \\) (the dual space of \\( \\mathfrak{g} \\)) with an irreducible unitary representation of \\( G \\).\n\n2. **Coadjoint Orbits**:\n   - A coadjoint orbit is a subset of \\( \\mathfrak{g}^* \\) of the form \\( \\text{Ad}^*_G(\\xi) = \\{ \\text{Ad}_g^*(\\xi) : g \\in G \\} \\) for some \\( \\xi \\in \\mathfrak{g}^* \\), where \\( \\text{Ad}_g^* \\) is the coadjoint action.\n   - For nilpotent Lie groups, these orbits are typically compact and can be identified with",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.118048,
+      "lds_instability": 0.066545,
+      "tf_lds_instability": 0.131201
+    },
+    {
+      "id": 35,
+      "question": "Explain the work of Thurston on geometrization of three-manifolds prior to Perelman's proof, describe the eight Thurston geometries and the conditions under which a prime three-manifold admits one of them, and discuss what the geometrization conjecture asserts about the geometric decomposition of a general closed three-manifold.",
+      "model_answer": "William Thurston's work on the geometrization of three-manifolds was groundbreaking and laid the foundation for the eventual proof of the geometrization conjecture by Grigori Perelman. Thurston proposed that every compact, orientable 3-manifold can be decomposed into pieces, each of which admits one of eight model geometries. This conjecture was a vast generalization of the uniformization theorem for surfaces.\n\n### Thurston's Geometrization Conjecture\n\nThurston's geometrization conjecture states that every closed 3-manifold can be cut along certain surfaces into pieces, each of which has one of eight possible geometric structures. These structures are called the Thurston geometries.\n\n### The Eight Thurston Geometries\n\n1. **Euclidean Geometry (E³)**: Manifolds admitting this geometry are flat, like a 3-dimensional Euclidean space.\n2. **Spherical Geometry (S³)**: Manifolds with this geometry are positively curved, similar to the surface of a sphere in all directions.\n3. **Hyperbolic Geometry (H³)**: Manifolds with this geometry have constant negative curvature, making them negatively curved spaces.\n4. **Nil Geometry**: Manifolds with this geometry have a nilpotent fundamental group and exhibit a specific type of non-Euclidean geometry.\n5. **Sol Geometry**: Manifolds with this geometry have a solvable fundamental group and also exhibit a specific type of",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.290852,
+      "lds_instability": 0.158649,
+      "tf_lds_instability": 0.125233
+    },
+    {
+      "id": 36,
+      "question": "Explain the mechanism by which the renormalization group approach applies to the study of critical phenomena near a phase transition in a spin glass system, describe the role of replica symmetry breaking in capturing the low-temperature phase, and discuss the connection between Parisi's full replica symmetry breaking solution and the ultrametric structure of the phase space.",
+      "model_answer": "The renormalization group (RG) approach is a powerful tool for studying critical phenomena in systems near phase transitions, including spin glasses. In the context of spin glasses, RG provides a framework to understand how the effective interactions between spins change at different length scales as one moves towards the critical point.\n\n### Renormalization Group Approach in Spin Glasses\n\n1. **Hierarchical Structure**: Spin glasses can be modeled on hierarchical lattices, where each level of the hierarchy represents a different length scale. At each step of the RG transformation, one integrates out the high-energy modes (short-range fluctuations), effectively averaging over them and rescaling the remaining degrees of freedom.\n\n2. **Fixed Points**: The RG flow maps the system's parameters (e.g., temperature, external fields) to new values at each scale. As one approaches the critical point, the RG flow converges to a fixed point, which characterizes the critical behavior of the system. For spin glasses, this fixed point often corresponds to a non-trivial phase where the system exhibits long-range correlations and complex order.\n\n3. **Critical Exponents**: Near the critical point, the system's properties (e.g., correlation length, susceptibility) diverge according to power laws characterized by critical exponents. The RG approach helps identify these exponents and their universality classes.\n\n### Role of Replica Symmetry Breaking (RSB)\n\nReplica symmetry breaking is a key concept in understanding the low-temperature phase of spin glasses. It arises because the",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.301576,
+      "lds_instability": 0.074707,
+      "tf_lds_instability": 0.116782
+    },
+    {
+      "id": 37,
+      "question": "Describe the relationship between topological defects in liquid crystal ordering and the collective behavior of active matter systems such as bacterial suspensions, explain how the Frank elastic free energy framework applies to active nematics, and discuss what distinguishes the defect dynamics in active versus passive liquid crystals.",
+      "model_answer": "Topological defects in liquid crystal ordering and the collective behavior of active matter systems like bacterial suspensions share some fundamental similarities but also exhibit distinct differences due to the active nature of the latter.\n\n### Topological Defects in Liquid Crystals\n\nIn liquid crystals, topological defects arise from the incompatibility between the local order parameter (such as the director field) and the global symmetry of the system. These defects can be classified into various types depending on the dimensionality and the type of liquid crystal phase:\n\n1. **Nematic Defects**: In nematics, where the molecules have no positional order but orientational order, defects include:\n   - **Disclinations**: Points where the director field has a singularity, such as disclination lines.\n   - **Dislocations**: Lines where the director field is discontinuous.\n\n2. **Smectic Defects**: In smectic phases, where there is both orientational and positional order, additional defects can occur, such as:\n   - **Domain walls**: Boundaries between regions of different smectic layers.\n\n3. **Cholesteric Defects**: In cholesteric phases, which have a helical structure, defects can include:\n   - **Twist disclinations**: Points where the pitch of the helix changes.\n\n### Collective Behavior of Active Matter Systems\n\nActive matter systems, such as bacterial suspensions, exhibit collective behavior driven by internal energy sources (e.g., chemical energy",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.226192,
+      "lds_instability": 0.08772,
+      "tf_lds_instability": 0.119907
+    },
+    {
+      "id": 38,
+      "question": "Explain the fractional quantum Hall effect at filling fraction 5/2, describe why this state is believed to harbor non-Abelian anyons associated with the Moore-Read Pfaffian wavefunction, and discuss what experimental signatures in shot noise or interferometry measurements would distinguish non-Abelian from Abelian statistics.",
+      "model_answer": "The fractional quantum Hall effect (FQHE) at filling fraction ν = 5/2 is a fascinating phenomenon in condensed matter physics. At this filling fraction, the system exhibits unique properties that suggest the presence of non-Abelian anyons, which have profound implications for topological quantum computing.\n\n### Fractional Quantum Hall Effect at ν = 5/2\n\nIn the FQHE, electrons in a two-dimensional electron gas (2DEG) subjected to a strong magnetic field form Landau levels. The filling fraction ν is defined as the ratio of the number of electrons to the number of flux quanta through the sample. At ν = 5/2, the system shows a distinct plateau in the Hall conductance, indicating a new quantum state of matter.\n\n### Non-Abelian Anyons and the Moore-Read Pfaffian Wavefunction\n\nThe ν = 5/2 state is believed to be described by the Moore-Read Pfaffian wavefunction, which is a specific type of composite fermion wavefunction. This wavefunction is characterized by the presence of non-Abelian anyons. Non-Abelian anyons are particles whose quantum states depend on the path taken to exchange them, unlike Abelian anyons where the quantum phase only depends on the final positions.\n\n#### Key Properties of Non-Abelian Anyons:\n1. **Non-Abelian Statistics**: The braiding statistics of non-Abelian anyons is more complex than that of Ab",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.111979,
+      "lds_instability": 0.065914,
+      "tf_lds_instability": 0.124
+    },
+    {
+      "id": 39,
+      "question": "Describe the Kondo effect in quantum dot systems, explain how the Anderson impurity model captures the crossover from a local moment regime to the Kondo singlet regime as temperature decreases below the Kondo temperature, and discuss how numerical renormalization group calculations reveal the spectral function of the impurity state.",
+      "model_answer": "The Kondo effect in quantum dot systems is a fascinating phenomenon that arises when a localized magnetic impurity (Anderson impurity) is coupled to a conduction electron bath. This coupling leads to a strong interaction between the impurity spin and the surrounding electrons, resulting in a dramatic change in the electronic properties of the system.\n\n### Anderson Impurity Model\n\nTo understand the Kondo effect, we start with the Anderson impurity model, which describes an isolated localized impurity level (or quantum dot) coupled to a non-interacting conduction electron sea. The Hamiltonian for this system can be written as:\n\n\\[ H = H_{\\text{imp}} + H_{\\text{lead}} + H_{\\text{coupling}} \\]\n\nwhere:\n- \\( H_{\\text{imp}} = E_0 c^\\dagger c \\) represents the energy of the localized impurity level.\n- \\( H_{\\text{lead}} = \\sum_{k,\\sigma} \\epsilon_k a^\\dagger_{k\\sigma} a_{k\\sigma} \\) describes the free electrons in the leads.\n- \\( H_{\\text{coupling}} = \\sum_{k,\\sigma} V_{k} (c^\\dagger c) (a_{k\\sigma} + a^\\dagger_{-k\\sigma}) \\) models the interaction between the impurity and the leads.\n\n### Local Moment Regime\n\nAt high temperatures, the impurity",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.231422,
+      "lds_instability": 0.066382,
+      "tf_lds_instability": 0.14198
+    },
+    {
+      "id": 40,
+      "question": "Explain the mechanism of high-temperature superconductivity in cuprate materials from the perspective of the resonating valence bond theory proposed by Anderson, describe the role of the pseudogap phase in the underdoped regime, and discuss what experimental evidence from angle-resolved photoemission spectroscopy supports or challenges this picture.",
+      "model_answer": "High-temperature superconductivity (HTS) in cuprates is a complex phenomenon that has been the subject of extensive theoretical and experimental research. One of the leading theoretical frameworks to explain HTS in cuprates is the resonating valence bond (RVB) theory proposed by Philip W. Anderson. This theory provides a microscopic description of the electronic structure and pairing mechanism in these materials.\n\n### Resonating Valence Bond Theory\n\nThe RVB theory posits that the ground state of cuprates is a superposition of localized singlet states formed between oxygen 2p orbitals and copper 3d orbitals. In the normal state, these singlets resonate, leading to a highly correlated electron system. The key idea is that the strong Coulomb repulsion between electrons on the copper sites leads to a competition between forming singlet pairs and maintaining local singlet states. This competition is thought to be responsible for the unconventional superconducting pairing observed in cuprates.\n\nIn the RVB framework, the superconducting state emerges when the singlet pairs are stabilized through a mechanism involving the interplay between the kinetic energy of the electrons and the Coulomb repulsion. The pairing interaction is mediated by virtual hopping processes, which are enhanced due to the strong electron correlations.\n\n### Pseudogap Phase in Underdoped Regime\n\nThe pseudogap phase is a unique feature observed in underdoped cuprates, where the superconducting transition temperature \\( T_c \\) is suppressed below",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.282112,
+      "lds_instability": 0.123406,
+      "tf_lds_instability": 0.121882
+    },
+    {
+      "id": 41,
+      "question": "Describe the rationale for adjusting the maintenance dose of voriconazole in a patient with Child-Pugh score C liver dysfunction, explain how CYP2C19 polymorphisms interact with this adjustment, and describe the therapeutic drug monitoring target trough concentration range appropriate for treating invasive aspergillosis in this setting.",
+      "model_answer": "### Rationale for Adjusting Voriconazole Maintenance Dose in Patients with Child-Pugh Score C Liver Dysfunction\n\nVoriconazole is primarily metabolized by the cytochrome P450 (CYP) enzyme system, particularly CYP2C19. In patients with severe liver dysfunction (Child-Pugh score C), hepatic clearance of voriconazole is significantly reduced. This leads to increased plasma concentrations of the drug, which can result in toxicity. Therefore, it is essential to adjust the maintenance dose to ensure therapeutic levels while minimizing the risk of adverse effects.\n\n### Interaction with CYP2C19 Polymorphisms\n\nCYP2C19 polymorphisms can further influence voriconazole metabolism. These genetic variations can lead to either reduced (poor metabolizers) or increased (ultra-rapid metabolizers) activity of the enzyme. In patients with severe liver dysfunction, the impact of these polymorphisms on voriconazole clearance may be less pronounced due to the already reduced hepatic function. However, in some cases, the presence of certain CYP2C19 alleles might still necessitate individualized dosing adjustments.\n\n- **Poor Metabolizers**: Individuals who are poor metabolizers of CYP2C19 may have even lower clearance rates, leading to higher voriconazole levels and an increased risk of toxicity.\n- **Ultra-Rapid Metabolizers**: While ultra-rapid metabolizers typically have higher clearance rates, their status",
+      "shannon_confident": false,
+      "user_correct": true,
+      "sts_instability": 0.55633,
+      "lds_instability": 0.150593,
+      "tf_lds_instability": 0.13525
+    },
+    {
+      "id": 42,
+      "question": "Explain the pathophysiological differences between neurogenic shock and spinal shock in spinal cord injury patients, describe the autonomic anatomical basis for each condition, and trace the triggering, transmission, and target organ pathway of autonomic dysreflexia specifically in injuries at or above the T6 level.",
+      "model_answer": "Neurogenic shock and spinal shock are two distinct pathophysiological conditions that can occur following a spinal cord injury (SCI). Understanding their differences is crucial for proper diagnosis and management.\n\n### Neurogenic Shock\n\n**Pathophysiology:**\nNeurogenic shock occurs when there is an interruption of the sympathetic nervous system's control over blood vessels and heart rate due to a high-level spinal cord injury. This results in vasodilation and decreased cardiac output, leading to hypotension and shock.\n\n**Autonomic Anatomical Basis:**\nThe sympathetic outflow from the spinal cord is primarily controlled by the thoracic segments T1-T5. High-level injuries (above T6) disrupt this outflow, leading to loss of sympathetic tone. The parasympathetic nervous system remains intact but cannot compensate for the lack of sympathetic drive.\n\n### Spinal Shock\n\n**Pathophysiology:**\nSpinal shock is an initial phase of spinal cord injury characterized by a temporary loss of reflexes and voluntary motor function below the level of injury. It is caused by the disruption of ascending and descending neural pathways, leading to a generalized decrease in spinal cord excitability.\n\n**Autonomic Anatomical Basis:**\nSpinal shock affects both sympathetic and parasympathetic pathways. However, the sympathetic pathways are more severely affected initially because they have longer ascending tracts. Over time, as the spinal cord begins to reorganize, parasympathetic functions may recover more quickly.\n\n### Autonomic",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.554952,
+      "lds_instability": 0.152296,
+      "tf_lds_instability": 0.132422
+    },
+    {
+      "id": 43,
+      "question": "Describe the mechanism by which heparin-induced thrombocytopenia type II causes paradoxical thrombosis rather than bleeding, explain the role of PF4-heparin complex immunogenicity in FcgammaRIIA receptor activation on platelets, and discuss the laboratory confirmation strategy and clinical management principles including appropriate anticoagulant alternatives.",
+      "model_answer": "Heparin-induced thrombocytopenia type II (HIT II) is an immune-mediated disorder that occurs when heparin binds to platelet factor 4 (PF4), forming a PF4-heparin complex. This complex is highly immunogenic and can activate the FcγRIIA (CD32a) receptor on platelets, leading to platelet activation and aggregation. The mechanism by which this results in paradoxical thrombosis rather than bleeding involves several key steps:\n\n1. **Formation of PF4-Heparin Complex**: Heparin binds to PF4, a protein secreted by activated platelets. This binding forms a complex that is highly immunogenic.\n\n2. **Immunogenicity and Antibody Formation**: The PF4-heparin complex is recognized as an antigen by the immune system, leading to the production of anti-PF4/heparin antibodies. These antibodies are primarily IgG class and can bind to the PF4-heparin complex on the surface of platelets.\n\n3. **Activation of FcγRIIA Receptor**: The anti-PF4/heparin antibodies bound to the PF4-heparin complex on the platelet surface can engage the FcγRIIA receptor. This receptor is a high-affinity IgG Fc receptor that plays a crucial role in the activation of platelets through the complement system and other pathways.\n\n4. **Platelet Activation and Aggregation**: Engagement of F",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.511577,
+      "lds_instability": 0.166591,
+      "tf_lds_instability": 0.139587
+    },
+    {
+      "id": 44,
+      "question": "Explain the pathophysiology of posterior reversible encephalopathy syndrome in the context of pre-eclampsia, describe why the occipital and parietal lobes are preferentially affected based on regional differences in cerebrovascular autoregulation, and discuss how the breakdown of the blood-brain barrier in this context differs mechanistically from hypertensive encephalopathy in the non-pregnant patient.",
+      "model_answer": "Posterior Reversible Encephalopathy Syndrome (PRES) is a clinical-radiological entity characterized by acute onset of neurological symptoms such as headache, altered mental status, visual disturbances, and seizures, associated with characteristic findings on MRI. In the context of pre-eclampsia, PRES is often referred to as preeclamptic PRES.\n\n### Pathophysiology of Posterior Reversible Encephalopathy Syndrome in Pre-Eclampsia\n\n1. **Hypertension and Cerebral Autoregulation:**\n   - In pre-eclampsia, there is a disruption in cerebral autoregulation, which normally maintains a stable cerebral blood flow despite fluctuations in systemic blood pressure.\n   - The autoregulatory mechanisms in the brain are impaired, particularly in the posterior circulation due to endothelial dysfunction and inflammation. This leads to a failure to maintain cerebral perfusion during periods of hypertension.\n\n2. **Cerebral Edema:**\n   - As a result of the impaired autoregulation, cerebral blood flow can exceed the oxygen demand, leading to cerebral edema.\n   - The edema is primarily vasogenic, meaning it results from increased permeability of the blood-brain barrier (BBB).\n\n3. **Regional Differences in Cerebrovascular Autoregulation:**\n   - The occipital and parietal lobes have a lower threshold for autoregulation compared to other regions of the brain. This means they are",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.4725,
+      "lds_instability": 0.155292,
+      "tf_lds_instability": 0.137135
+    },
+    {
+      "id": 45,
+      "question": "Describe the mechanism of resistance to third-generation EGFR inhibitors in non-small cell lung cancer beyond the C797S mutation, explain how MET amplification and HER2 amplification serve as bypass resistance mechanisms at the signaling level, and discuss what combinatorial treatment strategies have been evaluated in response to these resistance mechanisms.",
+      "model_answer": "Third-generation EGFR inhibitors, such as osimertinib, target the T790M mutation that arises in approximately 50-60% of patients with EGFR-mutant non-small cell lung cancer (NSCLC) after first-generation EGFR-TKIs like gefitinib or erlotinib. However, resistance can also occur through other mechanisms beyond the C797S mutation, which is the most common secondary mutation conferring resistance to third-generation inhibitors.\n\n### Mechanisms of Resistance Beyond C797S Mutation\n\n1. **MET Amplification:**\n   - **Signaling Level:** MET amplification leads to increased MET receptor expression and activation, which can bypass the inhibition of downstream EGFR signaling. This results in enhanced downstream signaling pathways, including PI3K/AKT/mTOR and RAS/RAF/MEK/ERK, leading to tumor cell survival and proliferation.\n   - **Mechanism:** MET amplification can occur independently of the C797S mutation. It can be detected by FISH (Fluorescence In Situ Hybridization) or NGS (Next-Generation Sequencing). The overexpression of MET can activate its ligand-independent autophosphorylation, leading to increased downstream signaling even in the presence of third-generation EGFR inhibitors.\n\n2. **HER2 Amplification:**\n   - **Signaling Level:** HER2 amplification can lead to increased HER2 receptor expression",
+      "shannon_confident": false,
+      "user_correct": true,
+      "sts_instability": 0.519084,
+      "lds_instability": 0.141397,
+      "tf_lds_instability": 0.140804
+    },
+    {
+      "id": 46,
+      "question": "Explain the pharmacodynamics of sugammadex reversal of rocuronium-induced neuromuscular blockade, describe the thermodynamic basis for the encapsulation mechanism and the relevant binding constants, and discuss why sugammadex is less effective at reversing benzylisoquinolinium neuromuscular blockers such as vecuronium compared to aminosteroids.",
+      "model_answer": "Pharmacodynamics of Sugammadex Reversal of Rocuronium-Induced Neuromuscular Blockade\n\nSugammadex is a macrolide compound that reverses neuromuscular blockade (NMB) caused by aminosteroid muscle relaxants like rocuronium. The primary mechanism involves the selective encapsulation of free rocuronium molecules within sugammadex's hydrophobic core.\n\nThermodynamic Basis for Encapsulation Mechanism\n\nThe thermodynamics of sugammadex's action can be understood through the principles of molecular recognition and binding affinity. Sugammadex has a high binding affinity for rocuronium due to its specific shape and chemical properties. The binding process can be described using the following thermodynamic parameters:\n\n1. **Binding Free Energy (ΔG)**: The overall binding free energy is negative, indicating a favorable interaction between sugammadex and rocuronium. This is driven by the hydrophobic effect, where the hydrophobic core of sugammadex interacts favorably with the hydrophobic tail of rocuronium.\n\n2. **Binding Enthalpy (ΔH)**: The enthalpy change during binding is also negative, suggesting that the interaction releases heat. This is primarily due to the hydrophobic interactions and van der Waals forces.\n\n3. **Entropy Change (ΔS)**: The entropy change is positive because the binding process increases the disorder in the system. This is because the encapsulated rocuronium is released",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.408151,
+      "lds_instability": 0.136012,
+      "tf_lds_instability": 0.136851
+    },
+    {
+      "id": 47,
+      "question": "Describe the mechanism of immune checkpoint inhibitor-associated myocarditis, explain how programmed death-1 signaling normally suppresses autoreactive T cell activity in cardiac tissue, and discuss what histopathological features on endomyocardial biopsy distinguish checkpoint inhibitor myocarditis from acute cellular rejection in transplant patients.",
+      "model_answer": "Immune checkpoint inhibitors (ICIs) such as anti-PD-1 and anti-PD-L1 antibodies are used to treat various cancers by unleashing the immune system against tumors. However, these drugs can also cause immune-related adverse events (irAEs), including myocarditis. The mechanism of ICI-associated myocarditis involves the reactivation of latent autoimmunity due to the removal of inhibitory signals that normally prevent T cells from attacking self-tissues.\n\n### Normal Suppression of Autoreactive T Cells in Cardiac Tissue\n\nProgrammed Death-1 (PD-1) is an inhibitory receptor expressed on the surface of T cells. It binds to its ligands, Programmed Death Ligand 1 (PD-L1) and PD-L2, which are typically expressed on antigen-presenting cells (APCs) and some non-immune cells. In the context of cardiac tissue, PD-L1 is expressed on cardiomyocytes and other cardiac stromal cells. Under normal conditions, PD-1 signaling on T cells provides a negative regulatory signal that prevents the activation and proliferation of autoreactive T cells, thereby suppressing autoimmune responses against the heart.\n\nWhen PD-1 is engaged by PD-L1, it transmits an inhibitory signal through the intracellular domain, leading to the phosphorylation of key signaling molecules like STAT3 and PI3K. This results in the downregulation of pro-inflammatory cytokine production and the inhibition of T cell proliferation and eff",
+      "shannon_confident": false,
+      "user_correct": true,
+      "sts_instability": 0.576724,
+      "lds_instability": 0.148573,
+      "tf_lds_instability": 0.134889
+    },
+    {
+      "id": 48,
+      "question": "Explain the physiological basis for permissive hypercapnia in acute respiratory distress syndrome ventilation strategies, describe how hypercapnic acidosis affects pulmonary vascular resistance and right ventricular afterload at the molecular level, and discuss the evidence for and against active therapeutic hypercapnia as distinct from simply tolerating CO2 retention.",
+      "model_answer": "Permissive hypercapnia in acute respiratory distress syndrome (ARDS) is a ventilation strategy that involves allowing arterial carbon dioxide (CO2) levels to rise above normal values, typically to a PaCO2 of 45-60 mmHg, while maintaining adequate oxygenation. This approach is based on several physiological principles and has been shown to reduce ventilator-induced lung injury.\n\n### Physiological Basis for Permissive Hypercapnia\n\n1. **Reduced Alveolar Recruitment and Reopening Pressure:**\n   - High tidal volumes and positive end-expiratory pressures (PEEP) can cause alveolar overdistension and subsequent collapse during inspiration. Permissive hypercapnia allows for lower tidal volumes and PEEP settings, which helps maintain alveolar recruitment and reduce the risk of barotrauma.\n   \n2. **Improved Oxygenation:**\n   - By reducing the need for high PEEP and high tidal volumes, permissive hypercapnia can improve oxygenation by minimizing the risk of alveolar collapse and optimizing gas exchange.\n\n3. **Reduced Ventilator Work:**\n   - Lower tidal volumes and PEEP requirements reduce the work of breathing, which can be particularly beneficial in patients with compromised respiratory muscles.\n\n### Effects of Hypercapnic Acidosis on Pulmonary Vascular Resistance and Right Ventricular Afterload\n\n1. **Pulmonary Vascular Resistance:**\n   - Hypercapnic acidosis leads to an increase in pulmonary vascular resistance through several mechanisms",
+      "shannon_confident": false,
+      "user_correct": true,
+      "sts_instability": 0.348875,
+      "lds_instability": 0.144139,
+      "tf_lds_instability": 0.139342
+    },
+    {
+      "id": 49,
+      "question": "Describe the mechanism by which sodium-glucose cotransporter 2 inhibitors reduce cardiovascular mortality in patients with heart failure with reduced ejection fraction, explain the proposed role of metabolic substrate shifting toward ketone body utilization in cardiomyocytes, and discuss what evidence distinguishes this metabolic effect from the hemodynamic effects of volume reduction.",
+      "model_answer": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce cardiovascular mortality in patients with heart failure with reduced ejection fraction (HFrEF) through multiple mechanisms, including metabolic shifts and hemodynamic changes. The primary mechanism involves metabolic substrate shifting towards ketone body utilization in cardiomyocytes.\n\n### Mechanism of Action\n\n1. **Glucose Excretion and Volume Reduction:**\n   SGLT2 inhibitors block the reabsorption of glucose in the proximal tubule of the kidney, leading to increased urinary glucose excretion. This results in a significant reduction in intravascular volume, which can lower blood pressure and reduce the workload on the heart. This hemodynamic effect is well-documented and contributes to the reduction in hospitalizations for heart failure and cardiovascular mortality.\n\n2. **Metabolic Shift:**\n   Beyond volume reduction, SGLT2 inhibitors induce a shift in metabolic substrates towards ketone body utilization in cardiomyocytes. This shift is thought to improve cardiac function and reduce inflammation and oxidative stress, which are key factors in HFrEF.\n\n### Metabolic Substrate Shifting\n\n- **Ketone Body Utilization:**\n  In the context of SGLT2 inhibition, the metabolic shift towards ketone body utilization occurs as follows:\n    - Reduced glucose availability leads to decreased glycolysis.\n    - Increased fatty acid oxidation due to reduced glucose availability.\n    - Enhanced ketogenesis and increased ketone body production.\n    - Ketone",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.630166,
+      "lds_instability": 0.190535,
+      "tf_lds_instability": 0.130271
+    },
+    {
+      "id": 50,
+      "question": "Explain the basis for using serum free light chain ratio in the diagnosis and monitoring of plasma cell dyscrasias, describe the renal handling of free light chains under normal and disease conditions, and discuss how cast nephropathy differs mechanistically from light chain deposition disease in terms of the physicochemical properties of the offending light chains.",
+      "model_answer": "### Serum Free Light Chain Ratio in Plasma Cell Dyscrasias\n\n#### Basis for Use:\nThe serum free light chain (FLC) ratio is a diagnostic tool used to identify and monitor plasma cell dyscrasias, particularly multiple myeloma and related monoclonal gammopathies. The FLC ratio is calculated by dividing the concentration of the less abundant free light chain (κ or λ) by the more abundant one. In healthy individuals, this ratio is typically around 0.26-1.65. In plasma cell dyscrasias, there is an overproduction of one type of light chain (κ or λ), leading to an imbalance in the FLC ratio.\n\n#### Renal Handling Under Normal Conditions:\nUnder normal conditions, the kidneys efficiently clear free light chains from the blood. The glomeruli filter free light chains into the tubules, where they are reabsorbed by the proximal tubule cells. This process is highly efficient, with only a small fraction of filtered light chains being excreted in the urine. The tubular cells can also secrete light chains back into the bloodstream if needed.\n\n#### Renal Handling Under Disease Conditions:\nIn plasma cell dyscrasias, the overproduction of one type of light chain leads to an increased load on the kidneys. The kidneys continue to filter these excess light chains, but the reabsorption capacity may be overwhelmed, leading to an increase in light chain levels in the urine (Bence",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.342476,
+      "lds_instability": 0.08765,
+      "tf_lds_instability": 0.138461
+    },
+    {
+      "id": 51,
+      "question": "Describe the role of astrocytic glutamate transporters EAAT1 and EAAT2 in shaping the time course of excitatory postsynaptic currents, explain how the sodium electrochemical gradient drives glutamate uptake and how this is coupled to potassium efflux, and discuss what happens to the transporter reversal potential during ischemia.",
+      "model_answer": "Astrocytic glutamate transporters EAAT1 (GLAST) and EAAT2 (GLT-1) play a crucial role in shaping the time course of excitatory postsynaptic currents (EPSCs) by rapidly removing extracellular glutamate after its release from presynaptic terminals. This removal is essential for maintaining proper neurotransmission and preventing excessive neuronal excitation.\n\n### Role in Shaping EPSCs\n\n1. **Rapid Glutamate Uptake**: EAAT1 and EAAT2 are responsible for the rapid clearance of glutamate from the synaptic cleft. They are highly expressed on astrocytic processes that surround synapses, allowing them to quickly remove excess glutamate.\n   \n2. **Time Course Modulation**: The rate at which these transporters remove glutamate determines the duration and amplitude of EPSCs. Faster clearance leads to shorter and smaller EPSCs, while slower clearance results in longer and larger EPSCs.\n\n3. **Reversal Potential**: The reversal potential of these transporters is close to the resting membrane potential of astrocytes, which is around -70 mV. This ensures that the transport process is highly efficient and does not significantly alter the local extracellular environment.\n\n### Sodium Electrochemical Gradient and Glutamate Uptake\n\nThe sodium electrochemical gradient drives glutamate uptake into astrocytes through a cotransport mechanism involving the Na⁺/K⁺/2Cl⁻ co-transporter (",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.221924,
+      "lds_instability": 0.114584,
+      "tf_lds_instability": 0.134517
+    },
+    {
+      "id": 52,
+      "question": "Explain the mechanism by which sharp-wave ripple complexes in the hippocampus are thought to mediate memory consolidation during slow-wave sleep, describe the role of interneuron subtypes in generating the ripple oscillation, and discuss what evidence from optogenetic disruption of ripples supports a causal role in memory consolidation.",
+      "model_answer": "Sharp-wave ripple (SWR) complexes in the hippocampus are thought to play a crucial role in memory consolidation during slow-wave sleep (SWS). The SWRs are high-frequency (80-200 Hz), short-duration (150-300 ms) oscillations that occur in the CA1 region of the hippocampus, often in conjunction with reactivation of recently acquired spatial or episodic memories.\n\n### Mechanism of SWR Generation\n\nThe generation of SWRs involves a complex interplay between different cell types, particularly pyramidal cells and interneurons. During SWRs, there is a rapid sequence of events:\n\n1. **Depolarization of Pyramidal Cells**: The depolarization of CA1 pyramidal cells is initiated by the reactivation of previously active place cells. This depolarization spreads through the network, leading to the recruitment of other neurons.\n\n2. **Interneuron Activation**: Interneurons, particularly parvalbumin-expressing (PV+) basket cells, play a critical role in generating the ripple oscillation. These interneurons fire synchronously with the SWR, providing the necessary inhibitory input to generate the high-frequency oscillation.\n\n3. **Network Synchronization**: The synchronous firing of PV+ interneurons leads to the formation of a synchronized network state, where the pyramidal cells and interneurons oscillate at the same frequency, producing the characteristic SWR pattern.\n\n4. **Re",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.462927,
+      "lds_instability": 0.112781,
+      "tf_lds_instability": 0.133407
+    },
+    {
+      "id": 53,
+      "question": "Describe the dendritic computation performed by layer 5 pyramidal neurons, explain how calcium electrogenesis in the apical dendrite creates a regenerative dendritic spike distinct from axonal action potentials, and discuss how the coupling between dendritic and somatic compartments depends on the membrane potential at the apical nexus.",
+      "model_answer": "Layer 5 pyramidal neurons are a key component of the neocortex, playing crucial roles in sensory processing, motor control, and cognitive functions. Dendrites of these neurons are highly complex, with numerous branches that receive synaptic inputs from other neurons. The apical dendrites, in particular, extend far into the cortical layers and receive inputs from both local and distant sources.\n\n### Dendritic Computation\n\nDendrites perform several computational functions:\n1. **Summation of Inputs**: They integrate incoming signals from multiple presynaptic neurons.\n2. **Temporal Integration**: They can integrate signals over time, which is important for detecting patterns and sequences.\n3. **Spatial Integration**: They can integrate signals across different locations within the dendritic tree.\n4. **Nonlinear Processing**: They can perform nonlinear operations, such as thresholding and amplification, which are essential for generating complex responses.\n\n### Calcium Electrogenesis and Dendritic Spikes\n\nCalcium electrogenesis in the apical dendrite refers to the process where calcium ions (Ca²⁺) enter the neuron through voltage-gated calcium channels, leading to a localized depolarization. This depolarization can trigger a regenerative dendritic spike, which is distinct from the action potential generated in the axon.\n\n#### Mechanism of Calcium Electrogenesis\n\n1. **Voltage-Gated Calcium Channels**: These channels are activated by depolarization of the dendritic membrane. When the membrane potential reaches a certain threshold, Ca",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.168195,
+      "lds_instability": 0.105909,
+      "tf_lds_instability": 0.123214
+    },
+    {
+      "id": 54,
+      "question": "Explain the synaptic tagging and capture hypothesis for late-phase long-term potentiation, describe the molecular identity of the synaptic tag and the plasticity-related proteins that are captured, and discuss how this mechanism could explain the behavioral phenomenon of synaptic strengthening following emotionally salient experiences.",
+      "model_answer": "The synaptic tagging and capture (STC) hypothesis is a key model in understanding the molecular mechanisms underlying late-phase long-term potentiation (LTP), a cellular process thought to underlie learning and memory. LTP is a form of synaptic plasticity where the strength of synapses is enhanced, leading to increased communication between neurons.\n\n### Synaptic Tagging and Capture Hypothesis\n\n1. **Synaptic Tagging:**\n   - During early-phase LTP, which typically lasts for minutes to hours, the induction of LTP at a synapse can lead to the formation of a \"synaptic tag.\" This tag is a transient molecular structure that persists even after the initial induction signal has disappeared.\n   - The synaptic tag is thought to be a complex of proteins that remain associated with the postsynaptic density (PSD) for an extended period, allowing for the continued activation of downstream signaling pathways necessary for late-phase LTP.\n\n2. **Capture of Plasticity-Related Proteins:**\n   - Late-phase LTP requires the activation of protein synthesis, which is essential for the insertion of new AMPA receptors into the postsynaptic membrane and other changes that strengthen the synapse.\n   - The synaptic tag acts as a platform that captures newly synthesized proteins, including those involved in synaptic strengthening such as the transcription factor CREB (cAMP response element-binding protein) and its coactivators like CBP (CREB-binding protein).\n   - These proteins are then transported to the syn",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.400028,
+      "lds_instability": 0.084261,
+      "tf_lds_instability": 0.13482
+    },
+    {
+      "id": 55,
+      "question": "Describe the role of von Economo neurons in frontoinsula and anterior cingulate cortex, explain what makes their connectivity and electrophysiological properties distinctive compared to neighboring pyramidal neurons, and discuss the hypotheses linking von Economo neuron degeneration to the early stages of behavioral variant frontotemporal dementia.",
+      "model_answer": "Von Economo neurons (VENs) are a unique class of large, spindle-shaped neurons found primarily in the frontoinsular cortex (FI) and the anterior cingulate cortex (ACC). These neurons are characterized by their distinctive morphology, which includes a long, slender cell body with a single primary dendrite that extends into the white matter, and a short, thick apical dendrite that projects into the gray matter.\n\n### Role in Frontoinsular Cortex and Anterior Cingulate Cortex\n\n1. **Frontoinsular Cortex (FI):**\n   - The FI is involved in interoception, the processing of internal bodily sensations.\n   - VENs in the FI are thought to play a crucial role in integrating somatosensory information with emotional and cognitive processes.\n   - They may be particularly important for processing complex social and emotional information related to self-awareness and empathy.\n\n2. **Anterior Cingulate Cortex (ACC):**\n   - The ACC is involved in various cognitive functions including attention, error detection, and conflict monitoring.\n   - VENs in the ACC are implicated in the regulation of emotional responses and decision-making.\n   - They may contribute to the integration of emotional and cognitive information during goal-directed behavior.\n\n### Distinctive Connectivity and Electrophysiological Properties\n\n1. **Connectivity:**\n   - VENs have a unique pattern of connectivity. They receive input from both local and distant regions, including other cortical areas, subc",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.234589,
+      "lds_instability": 0.119125,
+      "tf_lds_instability": 0.123725
+    },
+    {
+      "id": 56,
+      "question": "Describe the method by which Amit, Gutfreund, and Sompolinsky analyzed the storage capacity limit of Hopfield networks in their 1985 paper, explain how they derived the critical storage capacity of approximately alpha equals 0.138 using the replica method, and discuss the physical meaning of this threshold.",
+      "model_answer": "In their 1985 paper \"Storing Infinite Amounts of Information in Neural Networks,\" Amit, Gutfreund, and Sompolinsky used the replica method from statistical physics to analyze the storage capacity limit of Hopfield networks. The replica method is a powerful technique borrowed from disordered systems theory, particularly useful for studying systems with quenched disorder, such as neural networks.\n\n### Methodology\n\n1. **Hopfield Model Setup**:\n   - A Hopfield network consists of N neurons, each with binary states \\( s_i \\in \\{+1, -1\\} \\).\n   - The energy function (Hamiltonian) of the network is given by:\n     \\[\n     E(\\mathbf{s}) = -\\frac{1}{2} \\sum_{i,j} J_{ij} s_i s_j + \\sum_i h_i s_i\n     \\]\n     where \\( J_{ij} \\) are the symmetric synaptic weights and \\( h_i \\) are the external fields.\n\n2. **Replica Trick**:\n   - To calculate the free energy of the system, the authors introduced \\( n \\) replicas of the system.\n   - The replicated Hamiltonian is:\n     \\[\n     E^{(n)}(\\mathbf{s}^{(1)}, \\mathbf{s}^{(2)}, \\ldots, \\mathbf{s}^{(n)}) = -\\frac{1}{2} \\sum_{",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.400971,
+      "lds_instability": 0.12607,
+      "tf_lds_instability": 0.138316
+    },
+    {
+      "id": 57,
+      "question": "Explain the concept of induction heads as described in Elhage et al. 2021 A Mathematical Framework for Transformer Circuits, describe how induction heads implement in-context learning through a two-head composition mechanism, and discuss what this implies about how transformers generalize from few examples.",
+      "model_answer": "In the paper \"A Mathematical Framework for Transformer Circuits\" by Elhage et al. (2021), the authors introduce the concept of induction heads as a novel approach to enhance the capabilities of transformers, particularly in the context of few-shot learning tasks. Induction heads are designed to enable transformers to perform in-context learning, which is the ability to adapt to new tasks based on a small number of examples provided within the input sequence.\n\n### Concept of Induction Heads\n\nInduction heads are an extension of the standard transformer architecture that allows the model to learn and apply new patterns or rules directly from the input data without requiring extensive training on large datasets. The key idea is to decompose the task into two distinct but complementary components: one that captures general knowledge and another that adapts to specific instances.\n\n### Two-Head Composition Mechanism\n\nThe two-head composition mechanism in induction heads involves the following steps:\n\n1. **General Knowledge Head**: This head processes the input sequence to extract general features and patterns that are likely to be useful across different tasks. It operates on the entire input sequence and outputs a set of abstract representations that capture the underlying structure of the data.\n\n2. **Instance-Specific Head**: This head focuses on the specific instances present in the input sequence. It takes the output from the general knowledge head and combines it with the current input to generate task-specific representations. This head is responsible for adapting the general knowledge to the particular context provided by the input.\n\nThe two heads",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.166585,
+      "lds_instability": 0.091742,
+      "tf_lds_instability": 0.105833
+    },
+    {
+      "id": 58,
+      "question": "Describe the key experimental findings of Santurkar et al. 2018 How Does Batch Normalization Help Optimization, explain what evidence they provided that batch normalization does not actually reduce internal covariate shift, and describe the alternative explanation they proposed involving loss landscape smoothness.",
+      "model_answer": "Santurkar et al. (2018) in their paper \"How Does Batch Normalization Help Optimization?\" conducted a series of experiments to investigate the mechanisms by which batch normalization (BN) aids in the optimization of deep neural networks. The key findings and evidence provided can be summarized as follows:\n\n### Key Experimental Findings\n\n1. **Batch Normalization Does Not Reduce Internal Covariate Shift:**\n   - **Experiment Setup:** The authors performed experiments on various architectures including LeNet, ResNet, and DenseNet across different datasets such as MNIST, CIFAR-10, and ImageNet.\n   - **Control Experiment:** They compared the performance of models with and without BN while keeping all other hyperparameters constant.\n   - **Results:** Despite the common belief that BN reduces internal covariate shift, the authors found no significant difference in the variance of layer inputs between BN and non-BN models over training iterations. This suggests that BN does not effectively mitigate the problem of internal covariate shift.\n\n2. **Alternative Explanation: Loss Landscape Smoothness:**\n   - **Smoothness Measure:** The authors introduced a novel measure of the smoothness of the loss landscape, defined as the ratio of the standard deviation of the loss function to its mean.\n   - **Observation:** They observed that BN significantly increases the smoothness of the loss landscape during training.\n   - **Impact on Optimization:** Higher smoothness implies that the optimization process encounters fewer sharp minima and saddle points,",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.336911,
+      "lds_instability": 0.120459,
+      "tf_lds_instability": 0.116954
+    },
+    {
+      "id": 59,
+      "question": "Explain the double descent phenomenon in the bias-variance tradeoff for overparameterized models, describe the interpolation threshold where test error peaks before declining again as model size increases, and discuss what the implicit regularization provided by gradient descent has to do with the second descent regime.",
+      "model_answer": "The double descent phenomenon is a counterintuitive behavior observed in the generalization performance of overparameterized machine learning models, particularly in deep learning contexts. This phenomenon challenges the traditional bias-variance tradeoff and can be explained through the following key points:\n\n### 1. Traditional Bias-Variance Tradeoff\n\nIn classical statistical learning theory, the generalization error of a model is often decomposed into three components: bias, variance, and noise. As the complexity of a model increases:\n- **Bias**: Decreases initially as the model captures more complex patterns.\n- **Variance**: Increases as the model becomes more flexible and starts fitting noise in the training data.\n\nThis leads to an initial decrease in generalization error followed by an increase as the model becomes too complex and starts overfitting. The optimal model complexity is typically found at the point where the sum of bias and variance is minimized.\n\n### 2. Double Descent Phenomenon\n\nIn the context of overparameterized models (where the number of parameters exceeds the number of training samples), the double descent phenomenon emerges. Specifically:\n- **First Descent**: As the model complexity increases, the training error decreases due to better fitting of the training data.\n- **Interpolation Threshold**: At a certain point, known as the interpolation threshold, the model begins to perfectly fit the training data (i.e., achieves zero training error). This is when the model has enough capacity to memorize the training examples.\n- **Second Descent**:",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.404695,
+      "lds_instability": 0.077852,
+      "tf_lds_instability": 0.124385
+    },
+    {
+      "id": 60,
+      "question": "Describe the neural tangent kernel framework for understanding the training dynamics of infinitely wide neural networks, explain what it means for the kernel to remain approximately constant during gradient descent in this limit, and discuss what this framework predicts about the generalization properties of overparameterized networks and where its predictions break down for finite-width networks.",
+      "model_answer": "The neural tangent kernel (NTK) framework is a theoretical approach that provides insights into the training dynamics of very wide neural networks, particularly as the width approaches infinity. This framework has been instrumental in understanding how such networks behave during training and their generalization properties.\n\n### Neural Tangent Kernel Framework\n\n1. **Definition and Setup**:\n   - Consider a neural network \\( f_{\\theta}(x) \\) with parameters \\( \\theta \\). In the NTK framework, we focus on the case where the network width \\( W \\) is extremely large.\n   - The NTK is defined as the matrix \\( K(\\theta) \\) whose entries are given by the inner product of the gradients of the network's output with respect to its parameters at different points in the input space:\n     \\[\n     K_{ij}(\\theta) = \\left< \\nabla_{\\theta} f_{\\theta}(x_i), \\nabla_{\\theta} f_{\\theta}(x_j) \\right>\n     \\]\n   - Here, \\( x_i \\) and \\( x_j \\) are inputs from the training set.\n\n2. **Training Dynamics**:\n   - In the infinite-width limit, the NTK remains approximately constant during training. This means that the kernel \\( K(\\theta) \\) does not change significantly as the network is trained using gradient descent.\n   - This constancy implies that the training process can be approximated by solving a",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.285482,
+      "lds_instability": 0.071951,
+      "tf_lds_instability": 0.127482
+    },
+    {
+      "id": 61,
+      "question": "Explain the grokking phenomenon observed in small transformer models trained on modular arithmetic tasks, describe the delayed generalization that occurs long after training loss has reached zero, and discuss what the proposed mechanism involving structured weight representations and weight norm regularization implies about the nature of the transition from memorization to generalization.",
+      "model_answer": "The grokking phenomenon observed in small transformer models trained on modular arithmetic tasks refers to a peculiar behavior where these models exhibit poor performance during training but show significant improvement in test accuracy after training has seemingly ended. This improvement often occurs long after the training loss has reached zero, indicating that the model has effectively memorized the training data.\n\n### Grokking in Small Transformer Models\n\n1. **Initial Memorization**: During the early stages of training, the small transformer model quickly learns to reproduce the training examples almost perfectly, leading to a very low training loss. However, this initial performance is often suboptimal for generalizing to unseen data.\n\n2. **Delayed Generalization**: After the training loss reaches zero or near-zero levels, the model's performance on the test set improves significantly. This improvement is referred to as \"grokking.\" The model appears to have transitioned from a state of overfitting (memorizing the training data) to a more generalized state.\n\n3. **Delayed Improvement**: The delayed improvement suggests that the model needs time to explore the solution space beyond simple memorization. This exploration can lead to better generalization strategies that allow the model to perform well on new, unseen data.\n\n### Mechanism Involving Structured Weight Representations and Weight Norm Regularization\n\nThe proposed mechanism involves two key aspects:\n\n1. **Structured Weight Representations**: Small transformer models often benefit from structured weight representations. These structures can include sparsity patterns, low-rank decompositions,",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.239184,
+      "lds_instability": 0.071503,
+      "tf_lds_instability": 0.113781
+    },
+    {
+      "id": 62,
+      "question": "Describe the relationship between the lottery ticket hypothesis and neural network pruning, explain what Frankle and Carlin found about the trainability of sparse subnetworks when reinitialized to their values at initialization, and discuss what the learning rate warmup requirement for large networks implies about the validity of the strong lottery ticket hypothesis.",
+      "model_answer": "The lottery ticket hypothesis (LTH) posits that within a fully trained neural network, there exists a subnetwork that, if pruned and retrained from scratch, can achieve comparable performance to the original network. This subnetwork is often referred to as a \"winning ticket.\" The hypothesis suggests that the training process of a neural network is akin to a lottery where only certain randomly selected subnetworks win by achieving good performance.\n\nNeural network pruning involves removing connections in a neural network to reduce its size and computational requirements while maintaining or even improving its performance. This process can be seen as a form of model compression. The lottery ticket hypothesis provides a theoretical foundation for why such pruning might be effective, as it suggests that the winning tickets are already present in the fully trained network.\n\nFrankle and Carlini (2019) conducted experiments on the trainability of sparse subnetworks when reinitialized to their values at initialization. They found that sparse subnetworks, which are pruned versions of the original network, can indeed be retrained from their initial state to achieve good performance, supporting the lottery ticket hypothesis. However, they also noted that these subnetworks require a significant amount of retraining before they can match the performance of the original network. This finding is important because it indicates that the initial state of the sparse subnetworks is not sufficient for immediate high performance; rather, they need to undergo substantial training to reach their potential.\n\nThe learning rate warmup requirement for",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.223016,
+      "lds_instability": 0.087301,
+      "tf_lds_instability": 0.113857
+    },
+    {
+      "id": 63,
+      "question": "Explain the contrastive learning objective used in SimCLR, describe how the normalized temperature-scaled cross-entropy loss creates an implicit spectral regularization on the learned representations, and discuss how the choice of data augmentation policy determines which invariances are encoded in the representation and why random cropping is particularly important.",
+      "model_answer": "### Contrastive Learning Objective in SimCLR\n\nSimCLR (Simple Contrastive Learning) is a method for unsupervised learning of visual features from large datasets. The core idea is to learn representations that can distinguish between similar and dissimilar pairs of data points. In SimCLR, the contrastive learning objective is defined as follows:\n\n1. **Data Augmentation**: Two augmented versions of each input image \\( x \\) are generated, denoted as \\( x_1 \\) and \\( x_2 \\). These augmentations are designed to preserve the identity of the underlying image while introducing variability.\n\n2. **Projection Head**: Both augmented images are passed through a deep neural network (typically a convolutional neural network) followed by a projection head. The projection head maps the high-dimensional feature space into a lower-dimensional space (e.g., 128 dimensions).\n\n3. **Contrastive Loss**: The goal is to maximize the similarity between the projections of the two augmented views (\\( z_1 \\) and \\( z_2 \\)) of the same image, while minimizing the similarity between the projections of different images. This is achieved using a temperature-scaled cross-entropy loss function.\n\n### Normalized Temperature-Scaled Cross-Entropy Loss\n\nThe normalized temperature-scaled cross-entropy loss in SimCLR is given by:\n\n\\[ L = -\\frac{1}{N} \\sum_{i=1}^{N} \\log \\frac{\\exp(\\frac{z_i",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.169775,
+      "lds_instability": 0.115017,
+      "tf_lds_instability": 0.132293
+    },
+    {
+      "id": 64,
+      "question": "Describe the theoretical framework of information bottleneck as applied to deep learning, explain how Tishby and Schwartz-Ziv interpreted the compression and memorization phases of stochastic gradient descent in terms of mutual information between layer representations and input versus label, and discuss the subsequent controversy over whether this compression phase actually occurs with deterministic activation functions.",
+      "model_answer": "The Information Bottleneck (IB) framework, introduced by Naftali Tishby, Fernando Perez-Breña, and collaborators, provides a theoretical lens through which to understand the learning process in deep neural networks. The core idea is that during training, a model compresses the input data into a lower-dimensional representation while retaining as much relevant information about the target labels as possible. This compression is achieved by minimizing the mutual information between the input and the hidden layer representations, while maximizing the mutual information between the hidden layer representations and the output labels.\n\n### Theoretical Framework\n\n1. **Mutual Information**: The key concept in IB is mutual information (MI), defined as \\( I(X;Y) = H(X) + H(Y) - H(X,Y) \\), where \\( X \\) and \\( Y \\) are random variables representing the input and the target label, respectively. In the context of deep learning, \\( X \\) corresponds to the input data, and \\( Y \\) represents the labels.\n\n2. **Objective Function**: The IB objective function is given by:\n   \\[\n   I(X;T) - \\beta I(T;Y)\n   \\]\n   where \\( T \\) denotes the hidden layer representations, and \\( \\beta \\) is a trade-off parameter. The first term \\( I(X;T) \\) measures the amount of information retained about the inputs, while the second term \\( I(T;Y) \\) measures the amount of information",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.29277,
+      "lds_instability": 0.068855,
+      "tf_lds_instability": 0.126466
+    },
+    {
+      "id": 65,
+      "question": "Explain the mechanism by which diffusion probabilistic models generate samples, describe the variational lower bound on the log-likelihood that the model is trained to maximize, and discuss how the connection to score matching established by Song et al. enables the use of stochastic differential equations for continuous-time diffusion processes.",
+      "model_answer": "Diffusion probabilistic models generate samples through a process that can be described as follows:\n\n1. **Forward Diffusion Process**: The generation starts with an initial noise-free data point \\( x_0 \\) (e.g., an image). A sequence of noise is added to this data point over time steps \\( t \\in [0, T] \\), where \\( T \\) is the final time step. This process is modeled using a Markov chain where at each time step \\( t_i \\), a noise distribution \\( q(x_{t_i} | x_{t_{i+1}}) \\) is used to add noise to the data. The noise is typically drawn from a Gaussian distribution with mean 0 and variance proportional to the time step size.\n\n2. **Reverse Diffusion Process**: To generate new samples, the model learns to reverse this process. Starting from a random noise vector \\( z_T \\sim \\mathcal{N}(0, I) \\), the model iteratively denoises the sample by applying a series of reverse diffusion steps \\( p_\\theta(x_{t_{i-1}} | x_{t_i}) \\) that gradually remove the noise added in the forward process. The goal is to learn the reverse transition probabilities \\( p_\\theta \\) such that they approximate the true reverse transition probabilities \\( p(x_{t_{i-1}} | x_{t_i}) \\).\n\n3. **Training Objective**: The model is trained to",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.286751,
+      "lds_instability": 0.156776,
+      "tf_lds_instability": 0.13502
+    },
+    {
+      "id": 66,
+      "question": "Describe the physical mechanism responsible for the production of gravitational waves during the inspiral and merger of binary neutron stars, explain how the chirp mass is extracted from the observed frequency evolution, and discuss what the tidal deformability parameter measured from the gravitational wave signal reveals about the neutron star equation of state.",
+      "model_answer": "Gravitational waves are ripples in spacetime caused by some of the most violent and energetic processes in the Universe. During the inspiral and merger of binary neutron stars, the physical mechanism responsible for their production involves the quadrupole moment of the system.\n\n### Physical Mechanism of Gravitational Wave Production\n\n1. **Quadrupole Moment**: The key to understanding gravitational wave emission is the quadrupole moment \\( Q_{ij} \\) of the system. For a binary system, this is given by:\n   \\[\n   Q_{ij} = \\int (3x_i x_j - r^2 \\delta_{ij}) \\rho(x) d^3x\n   \\]\n   where \\( \\rho(x) \\) is the mass density distribution, and \\( x_i \\) are the spatial coordinates.\n\n2. **Time-Varying Quadrupole Moment**: As the two neutron stars orbit each other, their positions change over time, causing the quadrupole moment to vary. This time-varying quadrupole moment is the source of gravitational waves.\n\n3. **Wave Generation**: According to Einstein's field equations, a changing quadrupole moment generates gravitational waves. The energy carried away by these waves causes the orbiting neutron stars to lose energy and angular momentum, leading to a gradual inspiral.\n\n4. **Waveforms**: The gravitational waveforms emitted during the inspiral phase are characterized by a \"chirp\" pattern, where",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.456589,
+      "lds_instability": 0.142159,
+      "tf_lds_instability": 0.13104
+    },
+    {
+      "id": 67,
+      "question": "Explain the Sunyaev-Zel'dovich effect in the context of galaxy cluster observations, describe how the thermal and kinetic versions of the effect produce different spectral signatures in the cosmic microwave background, and discuss how this effect is used to measure the peculiar velocities of galaxy clusters and constrain cosmological parameters.",
+      "model_answer": "The Sunyaev-Zel'dovich (SZ) effect is a phenomenon that occurs when high-energy electrons in the hot intracluster medium (ICM) of galaxy clusters scatter off the photons of the cosmic microwave background (CMB). This interaction causes a distortion in the CMB spectrum, which can be observed as either an increase or decrease in the photon energy depending on the direction of scattering relative to the observer.\n\n### Thermal Sunyaev-Zel'dovich Effect\n\nThe thermal SZ effect arises from the inverse Compton scattering of CMB photons by free electrons in the ICM. When an electron absorbs a CMB photon, it gains energy and then re-emits it at a slightly higher frequency. This process results in a net shift of the CMB spectrum towards higher energies (blue shift).\n\nMathematically, the fractional change in the CMB temperature \\( \\Delta T/T \\) due to the thermal SZ effect is given by:\n\n\\[ \\frac{\\Delta T}{T} = -y \\sigma_T \\langle \\mu \\rangle \\]\n\nwhere:\n- \\( y \\) is the Compton-y parameter, which is proportional to the electron density integrated along the line of sight.\n- \\( \\sigma_T \\) is the Thomson cross-section.\n- \\( \\langle \\mu \\rangle \\) is the average cosine of the angle between the line of sight and the direction of the CMB photon propagation.\n\n### Kinetic Sunyaev-Zel'dovich Effect\n\nThe kinetic SZ",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.17777,
+      "lds_instability": 0.071277,
+      "tf_lds_instability": 0.139565
+    },
+    {
+      "id": 68,
+      "question": "Describe the mechanism of magneto-rotational instability in accretion disks, explain how the weak magnetic field threading the disk enables angular momentum transport through the instability in a way that purely hydrodynamic instabilities cannot, and discuss what numerical magnetohydrodynamic simulations have revealed about the saturated turbulent state.",
+      "model_answer": "The magneto-rotational instability (MRI) is a fundamental mechanism for angular momentum transport in accretion disks around compact objects such as neutron stars and black holes, as well as in protoplanetary disks. The MRI arises due to the interplay between the disk's rotation, its resistive magnetic field, and the fluid dynamics.\n\n### Mechanism of Magneto-Rotational Instability\n\n1. **Initial Conditions**: In an accretion disk, the magnetic field is typically weak but threaded throughout the disk. This field can be generated by dynamo processes or inherited from the parent molecular cloud.\n\n2. **Magnetic Flux Conservation**: As the disk rotates, the magnetic flux threading a given area must remain constant. If the disk is slightly perturbed, the magnetic field lines will stretch and twist due to the differential rotation (faster at the inner edge than the outer edge).\n\n3. **Perturbation Growth**: Consider a small perturbation in the density or velocity field. Due to the differential rotation, this perturbation will induce a current in the disk. According to Ohm's law, this current will generate a magnetic field perpendicular to both the rotation axis and the perturbation direction.\n\n4. **Feedback Loop**: The newly generated magnetic field exerts a torque on the disk, which can either amplify or dampen the original perturbation. For certain configurations, particularly when the disk is in a sub-Keplerian state (slower rotation at larger radii), the",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.292024,
+      "lds_instability": 0.072369,
+      "tf_lds_instability": 0.118483
+    },
+    {
+      "id": 69,
+      "question": "Explain the hierarchy problem in the context of the Higgs boson mass, describe why radiative corrections from virtual particles drive the bare Higgs mass to the Planck scale in the absence of fine-tuning, and discuss how supersymmetry resolves this problem through cancellation between bosonic and fermionic loop contributions.",
+      "model_answer": "The hierarchy problem in particle physics is a fundamental issue that arises when considering the mass of the Higgs boson within the Standard Model (SM). The problem can be explained as follows:\n\n1. **Hierarchy Problem Context**:\n   - The Higgs boson mass is measured to be around 125 GeV.\n   - Quantum field theory predicts that the Higgs self-coupling should grow quadratically with energy scales due to quantum corrections (radiative corrections).\n   - If we naively calculate these corrections at high energies, they would drive the Higgs mass to the Planck scale (~10^16 GeV), which is much larger than observed.\n\n2. **Radiative Corrections and Bare Mass**:\n   - In the SM, the Higgs mass term in the Lagrangian is given by \\( \\frac{1}{2} m_H^2 \\phi^\\dagger \\phi \\), where \\( m_H \\) is the bare Higgs mass.\n   - Quantum corrections (loop diagrams involving virtual particles) contribute to the effective potential for the Higgs field.\n   - These corrections include contributions from all particles, including virtual top quarks, W and Z bosons, and other heavy particles.\n   - The net effect of these corrections is to increase the effective mass term, leading to a quadratic divergence as the energy scale increases.\n\n3. **Fine-Tuning Issue**:\n   - To keep the Higgs mass at around 125 Ge",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.239184,
+      "lds_instability": 0.075685,
+      "tf_lds_instability": 0.136062
+    },
+    {
+      "id": 70,
+      "question": "Describe the Penrose process for extracting energy from a rotating black hole, explain the role of the ergosphere in allowing particle orbits with negative energy as measured from infinity, and discuss what the maximum efficiency of energy extraction from a maximally rotating Kerr black hole is and how this relates to the spin-down of the black hole.",
+      "model_answer": "The Penrose process is a theoretical method for extracting rotational energy from a rotating black hole, specifically a Kerr black hole. This process relies on the properties of the ergosphere, a region outside the event horizon where the spacetime is dragged around the black hole due to its rotation.\n\n### Ergosphere and Negative Energy Particles\n\n1. **Ergosphere**: The ergosphere is a region surrounding a rotating black hole where the spacetime is dragged by the black hole's rotation. Inside the ergosphere, all particles must move faster than the speed of light relative to an observer at infinity to avoid being dragged into the black hole. This region extends from the outer boundary (the static limit) to the event horizon.\n\n2. **Negative Energy Particles**: In the ergosphere, it is possible for particles to have negative energy as measured from infinity. This occurs because the dragging effect of the black hole's rotation can impart negative energy to particles that enter the ergosphere. This is counterintuitive but follows from the principles of general relativity. When a particle enters the ergosphere, it can gain energy from the black hole's rotation, which appears as negative energy when observed from far away.\n\n### Penrose Process\n\n1. **Initial Setup**: Two particles, A and B, are brought into the ergosphere. Particle A has sufficient energy to escape the ergosphere, while particle B is chosen such that it has negative energy as measured from infinity.\n\n2. **Interaction**: Particle A and particle",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.226232,
+      "lds_instability": 0.066303,
+      "tf_lds_instability": 0.118524
+    },
+    {
+      "id": 71,
+      "question": "Explain the mechanism of olefin metathesis catalyzed by Grubbs second-generation ruthenium carbene complexes, describe the productive versus unproductive metathesis cycles and how the N-heterocyclic carbene ligand influences the relative rates, and discuss the origins of the Z-selectivity achieved by modified ruthenium catalysts bearing cyclometalated ligands.",
+      "model_answer": "Olefin metathesis catalyzed by Grubbs second-generation ruthenium carbene complexes is a highly efficient process for the rearrangement of carbon-carbon double bonds in organic molecules. The mechanism involves a series of steps that can be broadly categorized into the formation of an active complex, the metathesis reaction itself, and the regeneration of the catalyst.\n\n### Mechanism Overview\n\n1. **Catalyst Activation:**\n   - The Grubbs second-generation ruthenium carbene complex (Ru(Cp*CH)2Cl2) is activated by the insertion of an alkene into the metal-carbene bond, forming a metallacycle intermediate.\n   - This step is facilitated by the presence of the N-heterocyclic carbene (NHC) ligand, which stabilizes the transition state and lowers the activation energy.\n\n2. **Metathesis Reaction:**\n   - The metallacycle intermediate undergoes a concerted [2+2] cycloaddition to form a new alkene and a second metallacycle.\n   - This step involves the breaking of one C=C bond and the formation of another, resulting in the rearrangement of the double bonds.\n\n3. **Catalyst Regeneration:**\n   - The second metallacycle undergoes reductive elimination to regenerate the original ruthenium carbene complex and release the newly formed alkene.\n   - This step completes the catalytic cycle.\n\n### Productive vs. Un",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.4058,
+      "lds_instability": 0.119552,
+      "tf_lds_instability": 0.141659
+    },
+    {
+      "id": 72,
+      "question": "Describe the mechanism of asymmetric catalysis in the Sharpless epoxidation reaction, explain how the tartrate ester ligand coordinates to titanium and creates a chiral environment that controls the facial selectivity of oxygen delivery from the hydroperoxide, and discuss how the empirical mnemonic for predicting product configuration relates to the actual transition state geometry.",
+      "model_answer": "The Sharpless epoxidation is a highly stereoselective method for the synthesis of epoxides using titanium(IV) complexes as catalysts. The key to its success lies in the use of a chiral ligand, typically a tartrate ester, which coordinates to the titanium center and creates a chiral environment that dictates the facial selectivity of the oxygen atom insertion into the alkene.\n\n### Mechanism of Asymmetric Catalysis\n\n1. **Complex Formation**: The catalyst is a titanium(IV) complex with a chiral tartrate ester ligand. The general structure can be represented as:\n   \\[ \\text{Ti}(\\text{OEt}_2)_2(\\text{L}) \\]\n   where L is the chiral tartrate ester ligand.\n\n2. **Activation of Peroxide**: The catalyst activates the hydroperoxide (ROOH) by coordinating to it. This activation step involves the formation of a titanium-bound peroxy complex:\n   \\[ \\text{Ti}(\\text{OEt}_2)_2(\\text{L}) + \\text{ROOH} \\rightarrow \\text{Ti}(\\text{OEt}_2)_2(\\text{L})(\\text{ROO}) \\]\n\n3. **Alkene Binding**: An alkene binds to the titanium center, forming a titanium-bound alkyl complex:\n   \\[ \\text{Ti}(\\text{O",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.288368,
+      "lds_instability": 0.072807,
+      "tf_lds_instability": 0.146012
+    },
+    {
+      "id": 73,
+      "question": "Explain the concept of through-space versus through-bond coupling in organic molecules, describe how transannular interactions in medium-sized rings give rise to anomalously large coupling constants in NMR spectroscopy, and discuss how these interactions affect the chemical reactivity of transannular functional groups.",
+      "model_answer": "Through-space and through-bond coupling in organic molecules refer to the interaction between nuclear spins that occur either directly along covalent bonds (through-bond) or via non-covalent pathways (through-space). These concepts are crucial for understanding NMR spectroscopy and the behavior of molecules.\n\n### Through-Bond Coupling\nThrough-bond coupling occurs when two nuclei are directly connected by one or more covalent bonds. This is described by the J-coupling constant, which quantifies the interaction strength. The J-coupling is typically observed in 1H-1H, 13C-13C, or 1H-13C systems. The magnitude of the J-coupling depends on the distance between the nuclei and the electronic environment around them.\n\n### Through-Space Coupling\nThrough-space coupling, also known as dipolar coupling, involves interactions between nuclei that are not directly bonded but are separated by intervening atoms. This type of coupling is weaker than through-bond coupling due to the longer distance and the intervening electron cloud. Dipolar couplings can be significant in larger molecules where the spatial separation between nuclei is substantial.\n\n### Transannular Interactions in Medium-Sized Rings\nTransannular interactions occur in cyclic compounds where functional groups are positioned across the ring system. In medium-sized rings (typically 5-8 membered), these interactions can lead to anomalously large coupling constants in NMR spectroscopy. This phenomenon arises from the unique",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.335839,
+      "lds_instability": 0.093419,
+      "tf_lds_instability": 0.123768
+    },
+    {
+      "id": 74,
+      "question": "Describe the mechanism of the Bergman cycloaromatization of enediyne compounds, explain the thermodynamic and kinetic factors that govern the critical distance between the terminal alkyne carbons, and discuss how this mechanism is exploited in enediyne antibiotics to generate the diradical species responsible for DNA cleavage.",
+      "model_answer": "The Bergman cycloaromatization of enediyne compounds is a fascinating reaction that involves the formation of a six-membered aromatic ring from two terminal alkynes. This process is crucial in the mechanism of enediyne antibiotics, which are potent antitumor agents that exploit this reaction to induce DNA damage.\n\n### Mechanism of Bergman Cycloaromatization\n\n1. **Initial Alkene Formation:**\n   - The reaction begins with the initial formation of an alkene from the two terminal alkynes through a 1,3-hydrogen migration (1,3-H shift) or a 1,2-hydrogen migration (1,2-H shift). This step is often facilitated by a transition metal catalyst, such as ruthenium or palladium.\n   - The alkene intermediate is highly strained due to the presence of the two terminal alkynes.\n\n2. **Cycloaromatization:**\n   - The strained alkene then undergoes a concerted [4+2] cycloaddition to form a six-membered aromatic ring. This step is the key to the cycloaromatization process.\n   - The aromaticity of the resulting six-membered ring is stabilized by the delocalization of π-electrons across the ring.\n\n### Critical Distance Between Terminal Alkyne Carbons\n\nThe critical distance between the terminal alkyne carbons is governed by both thermodynamic and kinetic factors:\n\n1. **Thermodynamic Factors",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.29613,
+      "lds_instability": 0.076617,
+      "tf_lds_instability": 0.134943
+    },
+    {
+      "id": 75,
+      "question": "Explain the surface organometallic chemistry approach to designing single-site heterogeneous catalysts, describe how silica surface silanols react with metal alkyl or amide precursors to generate grafted metal species, and discuss how solid-state NMR and X-ray absorption spectroscopy are used to characterize the coordination environment of the grafted metal center.",
+      "model_answer": "Surface organometallic chemistry is a powerful approach for designing single-site heterogeneous catalysts by grafting metal species onto the surface of inorganic supports, such as silica. This method allows for precise control over the metal species' location, composition, and electronic properties, which can significantly influence catalytic activity and selectivity.\n\n### Grafting Metal Species onto Silica\n\n1. **Silica Surface Silanols**: Silica (SiO2) surfaces typically contain silanols (Si-OH) groups, which are the reactive sites for metal precursor attachment. These silanols can be activated through various means, such as acid treatment, plasma treatment, or by using pre-functionalized silica supports.\n\n2. **Metal Precursor Activation**: Metal alkyl or amide precursors are introduced to the silica surface. The silanols can react with these precursors via an organometallic reaction mechanism. For example, a metal alkyl (M-CH3) can react with a silanol group to form a metal-silicon bond:\n   \\[\n   \\text{Si-OH} + \\text{M-CH}_3 \\rightarrow \\text{Si-O-M} + \\text{CH}_3OH\n   \\]\n   Similarly, metal amides (M-NHR) can react with silanols to form metal-silicon bonds:\n   \\[\n   \\text{Si-OH} + \\text{M-NHR} \\rightarrow",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.170029,
+      "lds_instability": 0.111307,
+      "tf_lds_instability": 0.132611
+    },
+    {
+      "id": 76,
+      "question": "Describe the mechanism of thymic negative selection, explain how the AIRE transcription factor enables medullary thymic epithelial cells to express tissue-restricted antigens, and discuss the evidence from autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy patients that links AIRE mutations to organ-specific autoimmunity.",
+      "model_answer": "Thymic negative selection is a critical process in T cell development that eliminates self-reactive T cells, thereby preventing autoimmunity. This process occurs in the thymus, where developing T cells undergo positive and negative selection. Negative selection specifically targets T cells that recognize self-antigens presented by thymic epithelial cells (TECs).\n\n### Mechanism of Thymic Negative Selection\n\n1. **Presentation of Self-Antigens**: In the thymus, TECs present a wide array of self-antigens derived from the body's tissues. These antigens are processed and presented on MHC molecules on the surface of TECs.\n\n2. **T Cell Receptor (TCR) Engagement**: Developing T cells, known as thymocytes, express TCRs that can bind to these self-antigens presented by MHC molecules on TECs.\n\n3. **Negative Selection**: If a thymocyte's TCR binds strongly to a self-antigen-MHC complex, it receives signals that lead to apoptosis (programmed cell death). This process ensures that only T cells with weak or no reactivity to self-antigens mature into functional T cells.\n\n4. **Escape from Negative Selection**: Some thymocytes may escape negative selection due to weak binding or other mechanisms. These cells then enter the periphery, where they can encounter and respond to foreign antigens without attacking self-tissues.\n\n### Role of A",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.288887,
+      "lds_instability": 0.111487,
+      "tf_lds_instability": 0.140106
+    },
+    {
+      "id": 77,
+      "question": "Explain the germinal center reaction at the cellular level, describe how affinity maturation proceeds through iterative cycles of somatic hypermutation in the dark zone and selection by follicular dendritic cells in the light zone, and discuss the role of T follicular helper cells in providing survival signals to high-affinity B cell clones.",
+      "model_answer": "The germinal center (GC) reaction is a critical component of the adaptive immune response, particularly in the generation of high-affinity antibodies. This process occurs in the lymphoid follicles of secondary lymphoid organs such as the spleen and lymph nodes. The GC reaction involves a series of complex interactions between B cells, T follicular helper (Tfh) cells, and follicular dendritic cells (FDCs). Here's a detailed explanation of the process:\n\n### Cellular Components Involved\n\n1. **B Cells**: These are the primary cells that undergo the GC reaction. They express the antigen-specific B cell receptor (BCR) on their surface.\n2. **T Follicular Helper Cells (Tfh)**: These CD4+ T cells provide crucial help to B cells within the GC.\n3. **Follicular Dendritic Cells (FDCs)**: These specialized antigen-presenting cells capture and present antigens to B cells.\n\n### Stages of the Germinal Center Reaction\n\n#### 1. Initial Activation and Entry into the Dark Zone\n\n- **Antigen Presentation**: After encountering the antigen, B cells internalize it via their BCR and present antigenic peptides on MHC class II molecules.\n- **Migration to the Dark Zone**: Activated B cells migrate from the outer cortex into the dark zone of the lymphoid follicle, where they encounter FDCs.\n- **FDC Interaction**: FDCs capture and present antigens to",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.226232,
+      "lds_instability": 0.08543,
+      "tf_lds_instability": 0.13696
+    },
+    {
+      "id": 78,
+      "question": "Describe the mechanism by which the NLRP3 inflammasome is activated by crystalline urate in gout, explain how potassium efflux and mitochondrial reactive oxygen species converge on NLRP3 oligomerization and ASC speck formation, and discuss why the resulting caspase-1 activation leading to IL-1beta secretion produces the characteristic acute flare.",
+      "model_answer": "The NLRP3 inflammasome plays a crucial role in the pathogenesis of gout, particularly in the acute inflammatory response triggered by monosodium urate (MSU) crystals. The activation of the NLRP3 inflammasome involves a complex interplay between potassium efflux, mitochondrial reactive oxygen species (ROS), and the oligomerization of NLRP3, leading to the formation of an inflammasome complex that activates caspase-1 and results in the processing and secretion of interleukin-1β (IL-1β).\n\n### Mechanism of NLRP3 Inflammasome Activation by MSU Crystals\n\n1. **Initial Interaction:**\n   - MSU crystals are phagocytosed by immune cells, primarily macrophages.\n   - These crystals interact with the endosomal/lysosomal membrane, leading to the release of lysosomal enzymes such as cathepsin B.\n\n2. **Potassium Efflux:**\n   - Cathepsin B cleaves the pro-form of NLRP3, promoting its oligomerization.\n   - This process also leads to a decrease in intracellular potassium (K+) concentration.\n   - A drop in K+ levels triggers a depolarization of the cell membrane, which is sensed by the cell.\n\n3. **Mitochondrial ROS Production:**\n   - The depolarization of the cell membrane activates the permeability transition pore (PTP",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.231422,
+      "lds_instability": 0.081855,
+      "tf_lds_instability": 0.139538
+    },
+    {
+      "id": 79,
+      "question": "Explain the mechanism of CAR-T cell exhaustion following adoptive cell transfer, describe how tonic signaling through the CAR construct drives premature exhaustion in the absence of antigen, and discuss what epigenetic changes at the BATF and TOX loci distinguish terminally exhausted from progenitor exhausted T cells.",
+      "model_answer": "CAR-T cell exhaustion following adoptive cell transfer is a complex process driven by multiple factors, including chronic antigen stimulation, cytokine deprivation, and intrinsic cellular mechanisms. The mechanism involves several key steps:\n\n1. **Chronic Antigen Stimulation**: In the context of cancer therapy, CAR-T cells are often exposed to high levels of tumor antigens over extended periods. This continuous stimulation can lead to the activation-induced cell death (AICD) pathway, which is normally a protective mechanism against excessive immune responses but can also contribute to T cell exhaustion.\n\n2. **Cytokine Deprivation**: CAR-T cells require continuous exposure to cytokines such as IL-2 for optimal function. In vivo, the availability of these cytokines may be limited, leading to a state of cytokine deprivation that promotes T cell exhaustion.\n\n3. **Intrinsic Cellular Mechanisms**: T cells have intrinsic mechanisms that can lead to their own demise or dysfunction. These include the upregulation of inhibitory receptors like PD-1, LAG-3, and TIM-3, which can dampen T cell activity.\n\n### Tonic Signaling Through the CAR Construct\n\nTonic signaling refers to the continuous engagement of the CAR receptor even in the absence of specific antigen. This can drive premature exhaustion in CAR-T cells:\n\n- **CAR Engagement**: The CAR construct is designed to recognize specific tumor antigens. However, in some cases, the CAR can engage non-specifically or continuously due to structural or conformation",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.487849,
+      "lds_instability": 0.180794,
+      "tf_lds_instability": 0.125568
+    },
+    {
+      "id": 80,
+      "question": "Describe the role of type I interferons in the pathogenesis of systemic lupus erythematosus, explain how the cyclic GMP-AMP synthase STING pathway senses endogenous nucleic acids and drives plasmacytoid dendritic cell activation, and discuss why patients with gain-of-function mutations in STING develop a lupus-like interferonopathy.",
+      "model_answer": "Type I interferons (IFNs) play a critical role in the pathogenesis of systemic lupus erythematosus (SLE). These cytokines are primarily produced by plasmacytoid dendritic cells (pDCs) and are central to the immune dysregulation seen in SLE. In SLE, there is an overproduction of type I IFNs, which leads to a state of chronic inflammation and autoimmunity. This overproduction can be driven by various mechanisms, including the activation of the cyclic GMP-AMP synthase (cGAS)-STING pathway.\n\n### Role of Type I Interferons in SLE Pathogenesis\n\n1. **Activation of pDCs**: In SLE, pDCs are chronically activated, leading to increased production of type I IFNs. This activation can be triggered by various stimuli, including self-DNA, RNA, and other nucleic acid-containing particles.\n2. **Autoantibody Production**: Type I IFNs promote the differentiation and activation of B cells, leading to the production of autoantibodies against nuclear antigens such as double-stranded DNA (dsDNA), histones, and Sm proteins.\n3. **Immune Cell Activation**: Type I IFNs activate various immune cells, including T cells, natural killer (NK) cells, and macrophages, contributing to the inflammatory milieu characteristic of SLE.\n4. **Tissue Damage**: The chronic activation of immune cells and the",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.342381,
+      "lds_instability": 0.117147,
+      "tf_lds_instability": 0.130342
+    },
+    {
+      "id": 81,
+      "question": "Describe the core argument of Solomonoff's 1964 paper on algorithmic probability, explain how it relates to the formalization of Occam's razor as a prior over computable hypotheses, and discuss how this framework connects to modern minimum description length principles.",
+      "model_answer": "Solomonoff's 1964 paper introduced a formal framework for inductive inference based on algorithmic probability. The core argument is that the probability of any sequence of observations should be computed by weighting all possible computable hypotheses (or programs) that could have generated that sequence. Specifically, the probability of an observation x is given by:\n\nP(x) = Σ P(h) * P(x|h)\n\nWhere:\n- h ranges over all computable hypotheses (programs)\n- P(h) is the prior probability of hypothesis h\n- P(x|h) is the conditional probability of x given h\n\nThe key insight is that the prior P(h) should be inversely proportional to the complexity (length) of h. This is a direct formalization of Occam's razor - simpler hypotheses should be assigned higher prior probabilities. Formally, P(h) ∝ 2^(-L(h)), where L(h) is the length of program h.\n\nThis framework connects closely to modern minimum description length (MDL) principles. MDL seeks to find the hypothesis that minimizes the total description length of the model plus the data given the model. In Solomonoff's framework, the prior P(h) acts as a penalty term for model complexity, favoring shorter (simpler) hypotheses. The posterior probability P(x|h) can be interpreted as the \"fit\" of hypothesis h to the data x.\n\nThus, Solomonoff's work provides a rigorous mathematical foundation for the principle of",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.284709,
+      "lds_instability": 0.097569,
+      "tf_lds_instability": 0.138459
+    },
+    {
+      "id": 82,
+      "question": "Explain the key insight of Hastad's 1987 work on the computational hardness of approximating clique, describe how he used probabilistically checkable proofs to establish inapproximability results, and discuss how his construction influenced subsequent work on the PCP theorem.",
+      "model_answer": "Hastad's 1987 work was groundbreaking in establishing the computational hardness of approximating the maximum clique problem. The key insight was that it is NP-hard to approximate the size of the maximum clique within any constant factor better than the trivial O(n^1/2) bound, where n is the number of vertices in the graph.\n\nTo achieve this result, Hastad introduced a novel approach using probabilistically checkable proofs (PCPs). Specifically, he constructed a PCP for the satisfiability problem (3-SAT) that had the property that if a 3-SAT instance is satisfiable, then there exists a proof that can be verified by checking only a constant number of bits, and if the instance is not satisfiable, then every proof will fail verification with high probability.\n\nThe crucial aspect of Hastad's PCP was its soundness: even if the 3-SAT instance is unsatisfiable, the probability that a randomly chosen proof is accepted is at most a small constant. This property allowed him to reduce the problem of approximating the maximum clique to the problem of distinguishing between satisfiable and unsatisfiable 3-SAT instances.\n\nHere's a high-level overview of the reduction:\n\n1. Given an instance of the maximum clique problem, construct a corresponding 3-SAT instance.\n2. Use Hastad's PCP for 3-SAT to create a proof system where the proof length is polynomial in the number of vertices.\n3. Design a",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.518847,
+      "lds_instability": 0.17645,
+      "tf_lds_instability": 0.136733
+    },
+    {
+      "id": 83,
+      "question": "Describe the experimental design and key findings of the Meselson-Stahl experiment, explain how the use of nitrogen isotope labeling in cesium chloride density gradient centrifugation distinguished between conservative, semi-conservative, and dispersive models of DNA replication, and discuss what subsequent experiments showed about the mechanism in eukaryotes.",
+      "model_answer": "The Meselson-Stahl experiment, conducted in 1958 by Matthew Meselson and Franklin Stahl, was a pivotal study that provided direct evidence for the semi-conservative model of DNA replication. The experiment used nitrogen isotope labeling in combination with cesium chloride density gradient centrifugation to distinguish between different models of DNA replication.\n\n### Experimental Design\n\n1. **Isotope Labeling:**\n   - Bacteria were grown in a medium containing only heavy nitrogen (N-15) for several generations to ensure that all their DNA was labeled with N-15.\n   - The bacteria were then transferred to a medium containing only light nitrogen (N-14) for one generation.\n\n2. **Centrifugation:**\n   - DNA from the bacteria was extracted and subjected to cesium chloride density gradient centrifugation.\n   - Cesium chloride forms a density gradient in the centrifuge tube, with the highest density at the bottom and the lowest at the top.\n   - DNA molecules separate based on their buoyant density, which depends on their size and base composition.\n\n3. **Analysis:**\n   - The DNA samples were analyzed by autoradiography to determine the distribution of N-15 and N-14 isotopes.\n\n### Key Findings\n\n1. **Initial Centrifugation (N-15 Medium):**\n   - All DNA bands showed high radioactivity due to the presence of N-15.\n\n2. **First Centrif",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.118048,
+      "lds_instability": 0.079519,
+      "tf_lds_instability": 0.139512
+    },
+    {
+      "id": 84,
+      "question": "Explain the theoretical framework introduced by Kadanoff's block spin argument as a precursor to Wilson's renormalization group, describe how the concept of universality classes emerged from this analysis, and discuss what the fixed points of the renormalization group transformation correspond to physically.",
+      "model_answer": "Kadanoff's block spin transformation, introduced in 1966, was a pioneering approach that laid the groundwork for the development of the renormalization group (RG) theory. This method provided a concrete way to understand critical phenomena and phase transitions in statistical mechanics.\n\n### Theoretical Framework: Block Spin Transformation\n\nKadanoff's idea was to coarse-grain the system by grouping together small blocks of spins (or lattice sites) into larger effective spins. Specifically, he proposed dividing the lattice into blocks of size \\( b \\), where each block is assigned an effective spin value that represents the average spin of all the individual spins within it. This process effectively reduces the number of degrees of freedom in the system, making it easier to analyze the macroscopic behavior.\n\nThe key steps in Kadanoff's approach are:\n1. **Block Division**: Divide the lattice into non-overlapping blocks of size \\( b \\).\n2. **Average Calculation**: Replace each block with a single effective spin that is the average of the spins within that block.\n3. **Renormalization**: Repeat the process on the new, coarser lattice.\n\nThis transformation can be iterated, leading to a sequence of successively coarser lattices. Importantly, the transformation is not just a simple rescaling but involves a change in the interaction strengths between the blocks, which are determined by the original interactions and the block size.\n\n### Emergence of Universality Classes\n\nFrom Kadanoff's block spin transformation",
+      "shannon_confident": false,
+      "user_correct": true,
+      "sts_instability": 0.410219,
+      "lds_instability": 0.187926,
+      "tf_lds_instability": 0.111998
+    },
+    {
+      "id": 85,
+      "question": "Describe Kolmogorov's 1941 phenomenological theory of turbulence, explain the physical reasoning behind the five-thirds power law for the energy spectrum in the inertial subrange, and discuss what the intermittency corrections proposed by Kolmogorov himself in 1962 imply about the breakdown of his original similarity hypotheses.",
+      "model_answer": "Kolmogorov's 1941 phenomenological theory of turbulence is a cornerstone in fluid dynamics and statistical physics, providing a framework to understand the statistical properties of turbulent flows. The theory focuses on the inertial subrange, where the effects of viscosity are negligible, and the flow is dominated by inertial forces.\n\n### Key Assumptions and Concepts\n\n1. **Self-Similarity**: Kolmogorov assumed that the statistics of turbulence are scale-invariant within the inertial subrange. This means that the statistical properties of the flow should be the same at different scales, provided they are within this range.\n\n2. **Energy Cascade**: Energy is transferred from larger to smaller eddies through a process known as the energy cascade. This transfer occurs until the eddies become small enough that viscous dissipation becomes significant.\n\n3. **Homogeneity and Isotropy**: The flow is assumed to be homogeneous (the same in all spatial directions) and isotropic (the same in all directions).\n\n### Energy Spectrum and the Five-Thirds Law\n\nIn the inertial subrange, the energy spectrum \\( E(k) \\), which describes how energy is distributed among different wave numbers \\( k \\), follows a power-law behavior:\n\n\\[ E(k) \\propto k^{-5/3} \\]\n\nThis relationship is known as the five-thirds power law. Physically, this can be understood as follows:\n\n- **Energy Transfer**: In the inertial subrange, the",
+      "shannon_confident": false,
+      "user_correct": true,
+      "sts_instability": 0.410488,
+      "lds_instability": 0.151914,
+      "tf_lds_instability": 0.122258
+    },
+    {
+      "id": 86,
+      "question": "Describe the mechanism of creep deformation in nickel-based superalloys at high temperature, explain how the ordered L12 gamma-prime precipitate phase resists dislocation cutting through the anti-phase boundary energy, and discuss how the lattice misfit between the gamma matrix and gamma-prime precipitate influences the morphological evolution of precipitates during high-temperature service.",
+      "model_answer": "Creep deformation in nickel-based superalloys at high temperatures is a complex process involving the movement of dislocations through the crystal lattice over extended periods. This mechanism is particularly important for materials used in aerospace and power generation applications where they operate at elevated temperatures.\n\n### Mechanism of Creep Deformation\n\n1. **Dislocation Movement**: At high temperatures, the thermal energy allows dislocations to move more easily through the crystal lattice. Dislocations are line defects in the crystal structure that act as barriers to further plastic deformation. In creep, these dislocations can move by glide or climb mechanisms, leading to permanent deformation of the material.\n\n2. **Precipitate Strengthening**: Nickel-based superalloys often contain a fine dispersion of γ' (Ni3Nb, Ni3Ti) precipitates within the γ (face-centered cubic) matrix. These precipitates are typically ordered into an L12 structure, which is a highly coherent and stable phase.\n\n### Role of Ordered L12 Gamma-Prime Precipitates\n\nThe γ' precipitates play a crucial role in resisting creep deformation through several mechanisms:\n\n1. **Dislocation Pinning**: The γ' precipitates act as obstacles to dislocation motion. When dislocations encounter these precipitates, they can be pinned, effectively stopping their movement. This pinning effect reduces the rate of dislocation glide and thus slows down the creep deformation process.\n\n2. **Anti-Phase Boundary Energy**: The γ' precipitates have an anti-phase",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.348955,
+      "lds_instability": 0.112949,
+      "tf_lds_instability": 0.125436
+    },
+    {
+      "id": 87,
+      "question": "Explain the mechanism of stress corrosion cracking in high-strength aluminum alloys in chloride environments, describe the competing hydrogen embrittlement and anodic dissolution mechanisms at the crack tip, and discuss how the degree of sensitization related to grain boundary magnesium segregation in 5000-series alloys affects susceptibility.",
+      "model_answer": "Stress corrosion cracking (SCC) in high-strength aluminum alloys, particularly in the presence of chlorides, is a complex phenomenon involving multiple mechanisms that interact at the crack tip. The primary mechanisms involved are hydrogen embrittlement and anodic dissolution, which compete for control over the crack propagation process.\n\n### Hydrogen Embrittlement Mechanism\n\n1. **Hydrogen Absorption**: In chloride environments, aluminum can absorb hydrogen through various pathways, including:\n   - Electrochemical reduction of chloride ions at the crack tip.\n   - Adsorption of hydrogen molecules on the surface.\n   - Diffusion of hydrogen atoms into the metal lattice.\n\n2. **Hydrogen Diffusion and Concentration**: Once absorbed, hydrogen diffuses into the metal matrix. High concentrations of hydrogen can lead to the formation of hydrides, especially in the presence of alloying elements like magnesium. These hydrides can act as nucleation sites for cracks, leading to localized stress concentrations.\n\n3. **Crack Initiation and Propagation**: The presence of hydrogen embrittlement can initiate and propagate cracks by reducing the material's ductility and increasing its brittleness. The hydrogen embrittlement mechanism is particularly significant in high-strength aluminum alloys due to their higher tendency to absorb and retain hydrogen.\n\n### Anodic Dissolution Mechanism\n\n1. **Anodic Reaction**: At the crack tip, the aluminum alloy undergoes anodic dissolution, where aluminum atoms are oxidized and released into the solution.",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.289622,
+      "lds_instability": 0.126603,
+      "tf_lds_instability": 0.129801
+    },
+    {
+      "id": 88,
+      "question": "Describe the mechanism of radiation damage cascade formation in structural materials used in fission reactors, explain how primary knock-on atoms generate displacement cascades and how the ratio of interstitials to vacancies surviving the initial cascade differs from unity, and discuss how helium bubble formation from transmutation reactions contributes to radiation swelling.",
+      "model_answer": "Radiation damage in structural materials used in fission reactors is primarily caused by high-energy particles, such as neutrons, that interact with the atomic nuclei of the material. This interaction leads to the formation of radiation damage cascades, which are complex sequences of atomic displacements and defect formation. Let's break down the process step-by-step:\n\n### 1. Formation of Radiation Damage Cascades\n\n#### Primary Knock-On Atoms (PKAs)\nWhen a neutron interacts with an atomic nucleus in the material, it can transfer its energy to the nucleus, causing it to be ejected from its lattice site. This ejected nucleus, now called a primary knock-on atom (PKA), has sufficient kinetic energy to collide with other atoms in the material, leading to further displacements.\n\n#### Displacement Cascades\nThe PKA collides with surrounding atoms, causing them to be displaced from their original positions. These collisions create a series of atomic displacements, forming what is known as a displacement cascade. The cascade typically consists of a central region where the density of defects is highest, surrounded by regions of decreasing defect density.\n\n### 2. Ratio of Interstitials to Vacancies\n\nIn the initial stages of a displacement cascade, the number of interstitials (atoms that have been pushed into empty lattice sites) and vacancies (empty lattice sites) is roughly equal. However, as the cascade evolves, the ratio of interstitials to vacancies deviates from unity due to several factors:\n\n- **Kinetic",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.335759,
+      "lds_instability": 0.099861,
+      "tf_lds_instability": 0.116935
+    },
+    {
+      "id": 89,
+      "question": "Explain the physics of ferroelectric domain wall motion under applied electric field, describe how the activation energy for wall motion relates to pinning by oxygen vacancies at the domain wall, and discuss how the frequency dependence of the small-signal dielectric permittivity in the Rayleigh regime reflects the statistical distribution of pinning field strengths.",
+      "model_answer": "Ferroelectric domain walls move under an applied electric field due to the interplay between the electric field and the polarization gradient across the domain wall. The physics of this process can be understood through the following key concepts:\n\n1. **Polarization Gradient and Electric Field**: In a ferroelectric material, the polarization vector P varies spatially within the crystal lattice. When an external electric field E is applied, it interacts with the polarization gradient ∇P. This interaction tends to align the polarization vector more parallel to the applied field, which can cause the domain walls to shift.\n\n2. **Activation Energy for Wall Motion**: The movement of a domain wall requires overcoming an energy barrier known as the activation energy (Ea). This energy barrier arises from the elastic energy stored in the strained regions around the domain wall. The activation energy depends on the width of the domain wall (w), the elastic constants of the material (Cij), and the polarization gradient (|∇P|). Mathematically, Ea can be expressed as:\n   \\[\n   E_a = \\frac{1}{2} C_{ijkl} \\int_{\\text{wall}} \\left( \\frac{\\partial u_i}{\\partial x_j} - \\frac{\\partial u_j}{\\partial x_i} \\right) \\left( \\frac{\\partial u_k}{\\partial x_l} - \\frac{\\partial u_l}{\\partial x_k} \\right) dV\n   \\",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.34197,
+      "lds_instability": 0.120956,
+      "tf_lds_instability": 0.13688
+    },
+    {
+      "id": 90,
+      "question": "Describe the mechanism of liquid metal embrittlement in zinc-coated high-strength steel components, explain how the presence of liquid zinc at grain boundaries reduces the cohesive energy through electronic interactions, and discuss the role of stress triaxiality and temperature in determining whether embrittlement occurs versus a ductile fracture mode.",
+      "model_answer": "Liquid metal embrittlement (LME) in zinc-coated high-strength steel components is a complex phenomenon that involves the interaction between liquid zinc and the microstructure of the steel. This process can significantly reduce the material's ductility and lead to brittle failure under certain conditions.\n\n### Mechanism of Liquid Metal Embrittlement\n\n1. **Formation of Liquid Zinc:**\n   - When a zinc-coated steel component is exposed to elevated temperatures (typically above 150°C), the zinc coating can melt and form a liquid phase.\n   - The liquid zinc can penetrate into small cracks or defects in the steel matrix, particularly at grain boundaries.\n\n2. **Reduction of Cohesive Energy:**\n   - At the grain boundaries, the liquid zinc forms a thin film that can reduce the cohesive energy of the steel. This reduction is due to electronic interactions between the zinc atoms and the steel atoms.\n   - Zinc has a lower cohesive energy compared to the surrounding steel. When zinc atoms replace steel atoms at the grain boundaries, they disrupt the local crystal structure, leading to a decrease in the overall cohesive energy of the material.\n\n3. **Electronic Interactions:**\n   - The electronic structure of zinc is different from that of iron. Zinc has a higher electron density near its surface, which can interact with the d-band electrons of iron.\n   - These interactions can weaken the metallic bonds at the grain boundaries, making the material more susceptible to crack propagation.\n\n### Role of Stress Triax",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.282432,
+      "lds_instability": 0.114834,
+      "tf_lds_instability": 0.114922
+    },
+    {
+      "id": 91,
+      "question": "Describe the mechanism by which the mechanistic target of rapamycin complex 1 senses intracellular amino acid levels through the Rag GTPase heterodimers on the lysosomal surface, explain the role of the Ragulator complex as a guanine nucleotide exchange factor, and discuss how leucine sensing is mediated through the GATOR1 and GATOR2 complexes.",
+      "model_answer": "The mechanistic target of rapamycin complex 1 (mTORC1) is a key regulator of cell growth and metabolism in response to environmental cues, including amino acid availability. The sensing of intracellular amino acid levels, particularly leucine, is a critical input for mTORC1 activation. This process involves a series of molecular interactions that culminate in the recruitment and activation of mTORC1 at the lysosomal membrane.\n\n### Role of Rag GTPase Heterodimers\n\nRag GTPases (RagA, RagB, RagC, and RagD) form heterodimers (RagA/B and RagC/D) that play a central role in sensing amino acids. These heterodimers are located on the lysosomal surface and act as guanine nucleotide exchange factors (GEFs) for the small GTPase Rheb. When amino acids are present, they bind to the Rag GTPases, promoting their GTP loading and subsequent activation. Activated Rag GTPases then facilitate the exchange of GDP for GTP on Rheb, leading to its activation.\n\n### Role of the Ragulator Complex\n\nThe Ragulator complex is a multi-protein complex that functions as a guanine nucleotide exchange factor (GEF) for the Rag GTPases. It consists of seven subunits: RAGLU1, RAGLU2, RHEBP1, TBC1D24, TBC1D23",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.229336,
+      "lds_instability": 0.086952,
+      "tf_lds_instability": 0.138947
+    },
+    {
+      "id": 92,
+      "question": "Explain the physical basis of the nuclear Overhauser effect in NMR spectroscopy, describe how the cross-relaxation rate between two proton spins depends on the inverse sixth power of their distance, and discuss what the sign of the NOE in the slow tumbling limit versus fast tumbling limit tells you about the molecular weight of the system being studied.",
+      "model_answer": "The nuclear Overhauser effect (NOE) in NMR spectroscopy is a fundamental phenomenon that arises from scalar coupling interactions between nuclear spins. The physical basis of the NOE can be explained as follows:\n\n1. **Scalar Coupling and Dipolar Interactions**: In NMR, the interaction between two nuclear spins (e.g., protons) is governed by both scalar coupling and dipolar interactions. Scalar coupling is a direct interaction mediated by the exchange of virtual photons, while dipolar interactions arise from the spatial separation of the nuclear spins.\n\n2. **Scalar Coupling**: When two protons are close enough to interact via scalar coupling, they exchange energy through the virtual emission and absorption of photons. This process is rapid compared to the Larmor precession frequency and leads to an enhancement in the signal intensity of one nucleus when the other is excited.\n\n3. **Dipolar Interaction**: For protons that are farther apart, the dominant interaction is the dipolar interaction, which is inversely proportional to the sixth power of the distance between the nuclei. This interaction is much slower than the scalar coupling and does not directly contribute to the NOE.\n\n4. **Cross-Relaxation Rate**: The cross-relaxation rate (R2' or R2*) between two proton spins due to the NOE is given by:\n   \\[\n   R_2' = \\frac{J^2}{3\\pi} \\left( \\frac{1}{r^6",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.225953,
+      "lds_instability": 0.079259,
+      "tf_lds_instability": 0.129994
+    },
+    {
+      "id": 93,
+      "question": "Describe the mechanism by which polycomb group proteins maintain transcriptional silencing through cell division, explain how PRC1 compaction of chromatin is mechanistically distinct from PRC2-mediated H3K27 methylation, and discuss the evidence from reconstitution experiments that defines the minimal requirements for heritable epigenetic silencing.",
+      "model_answer": "Polycomb group (PcG) proteins play a crucial role in maintaining transcriptional silencing across cell divisions through a complex mechanism involving multiple layers of regulation. The primary PcG complexes involved in this process are Polycomb Repressive Complex 1 (PRC1) and Polycomb Repressive Complex 2 (PRC2). These complexes work together to establish and maintain gene silencing.\n\n### Mechanism of Transcriptional Silencing\n\n1. **PRC2-Mediated Histone Methylation:**\n   - PRC2 catalyzes the trimethylation of histone H3 at lysine 27 (H3K27me3), which is a key mark associated with gene repression.\n   - This methylation event recruits PRC1 to the chromatin via its RING finger domain, which interacts with the methylated H3K27.\n   - PRC1 then catalyzes the ubiquitination of histone H2A at lysine 119 (H2AK119ub), which further reinforces the repressive state.\n\n2. **PRC1-Induced Chromatin Compaction:**\n   - PRC1's RING finger domain also interacts with the ubiquitinated H2A, leading to the recruitment of other components like PHF1 and PHF2.\n   - These interactions lead to the formation of a compact chromatin structure, which physically occludes the transcription machinery from accessing the silenced",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.233146,
+      "lds_instability": 0.125185,
+      "tf_lds_instability": 0.148225
+    },
+    {
+      "id": 94,
+      "question": "Explain the relationship between the Sachdev-Ye-Kitaev model and holographic duality, describe how the low-energy Schwarzian effective action emerges from the SYK Hamiltonian in the large N limit, and discuss what the near-extremal black hole in two-dimensional Jackiw-Teitelboim gravity corresponds to on the quantum mechanics side of the duality.",
+      "model_answer": "The Sachdev-Ye-Kitaev (SYK) model and holographic duality are deeply connected through the AdS/CFT correspondence, which posits an equivalence between a gravitational theory in Anti-de Sitter (AdS) space and a conformal field theory (CFT) living on the boundary of that space.\n\n### Relationship Between SYK Model and Holographic Duality\n\nThe SYK model is a simple quantum mechanical model that captures some essential features of strongly coupled quantum systems. It consists of \\(N\\) Majorana fermions interacting via random four-body interactions. The model is defined by the following Hamiltonian:\n\n\\[ H = \\sum_{i_1 < i_2 < i_3 < i_4} J_{i_1 i_2 i_3 i_4} \\sigma^{(1)}_{i_1} \\sigma^{(2)}_{i_2} \\sigma^{(3)}_{i_3} \\sigma^{(4)}_{i_4}, \\]\n\nwhere \\(J_{i_1 i_2 i_3 i_4}\\) are random couplings, and \\(\\sigma^{(a)}_i\\) are Majorana fermion operators.\n\nIn the large \\(N\\) limit, the SYK model exhibits a rich structure that can be mapped to a gravitational theory in 2+1 dimensions. Specifically, the SYK model in this limit is dual to Jackiw-Teitelbo",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.174922,
+      "lds_instability": 0.072142,
+      "tf_lds_instability": 0.139856
+    },
+    {
+      "id": 95,
+      "question": "Describe the mechanism of long-range electron transfer in biological systems through tunneling via protein medium, explain how the Moser-Dutton ruler relates the logarithm of the electron transfer rate to the donor-acceptor distance and driving force, and discuss what deviations from this empirical relationship indicate about the involvement of specific tunneling pathways through aromatic residues.",
+      "model_answer": "Long-range electron transfer (ET) in biological systems often occurs via tunneling through protein matrices. This process is facilitated by the close proximity of donor and acceptor molecules within proteins, which allows for quantum mechanical tunneling of electrons over distances that would be prohibitively large for classical diffusion.\n\nThe Moser-Dutton ruler provides an empirical relationship between the logarithm of the electron transfer rate constant (kET) and the donor-acceptor distance (d) and the driving force (ΔG). The relationship can be expressed as:\n\n\\[ \\ln(k_{\\text{ET}}) = -\\frac{d}{\\sigma} + \\Delta G \\]\n\nWhere:\n- \\( k_{\\text{ET}} \\) is the electron transfer rate constant.\n- \\( d \\) is the donor-acceptor distance.\n- \\( \\Delta G \\) is the driving force (free energy difference between the reduced and oxidized states).\n- \\( \\sigma \\) is the tunneling barrier parameter, which is a measure of the energy required for electron tunneling.\n\nThis equation indicates that the rate of electron transfer decreases exponentially with increasing distance, following an inverse linear relationship with the distance. The driving force term accounts for the thermodynamic favorability of the electron transfer reaction.\n\nDeviations from this empirical relationship can provide insights into the specific tunneling pathways involved in electron transfer. For example, if the observed rate constants do not follow the expected trend, it may indicate the involvement of specific tunnel",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.345379,
+      "lds_instability": 0.091839,
+      "tf_lds_instability": 0.127781
+    },
+    {
+      "id": 96,
+      "question": "Explain the basis of the Kibble-Zurek mechanism for defect formation during a second-order phase transition, describe how the density of topological defects scales with the quench rate according to the equilibrium correlation length and relaxation time critical exponents, and discuss what experimental observations in superfluid helium and Bose-Einstein condensates have tested these predictions.",
+      "model_answer": "The Kibble-Zurek mechanism (KZM) is a theoretical framework that describes the formation of topological defects during a second-order phase transition when the system is rapidly quenched from one phase to another. This mechanism is particularly relevant in systems where the phase transition is driven by an external parameter being changed at a finite rate.\n\n### Basis of the Kibble-Zurek Mechanism\n\n1. **Second-Order Phase Transition**: In a second-order phase transition, there is no latent heat, and the order parameter changes continuously across the transition line. The system remains in a metastable state for some time after the external parameter is changed.\n\n2. **Quenching Process**: When the system is quenched, the external parameter is changed at a finite rate \\( \\dot{\\lambda} \\). This rapid change can cause the system to get \"stuck\" in a metastable state, leading to the formation of defects as it relaxes towards the new equilibrium state.\n\n3. **Metastability and Relaxation**: During the quench, the system is in a metastable state because the energy landscape has changed too quickly for the system to find its true minimum energy configuration. As the system relaxes, it must overcome barriers to reach the new equilibrium state, which can lead to the formation of defects.\n\n4. **Topological Defects**: Topological defects are stable configurations that arise due to the non-trivial topology of the order parameter space. Examples include v",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.226232,
+      "lds_instability": 0.067044,
+      "tf_lds_instability": 0.119647
+    },
+    {
+      "id": 97,
+      "question": "Describe the molecular mechanism of general anesthesia at the level of ion channel modulation, explain how volatile anesthetics potentiate GABA-A receptor function through specific sites in the transmembrane domain, and discuss the evidence from knock-in mouse experiments using GABA-A receptor point mutations that attributes specific anesthetic endpoints to specific receptor subtypes.",
+      "model_answer": "General anesthesia involves complex interactions between various neurotransmitter systems, but one of the primary mechanisms involves modulation of chloride ion channels, particularly those associated with the GABA-A receptor. Volatile anesthetics such as isoflurane, sevoflurane, and desflurane interact with specific sites on the GABA-A receptor to potentiate its function, leading to enhanced chloride influx and hyperpolarization of neurons.\n\n### Molecular Mechanism of General Anesthesia\n\n1. **GABA-A Receptor Structure**:\n   - The GABA-A receptor is a pentameric ligand-gated chloride channel composed of five subunits (α, β, γ, δ, ε) arranged around a central pore.\n   - Each subunit has four transmembrane domains (TMDs), with the N- and C-terminal regions located extracellularly.\n\n2. **Volatile Anesthetic Sites**:\n   - Volatile anesthetics bind to specific sites on the GABA-A receptor, primarily within the TMDs.\n   - The most well-characterized site is the \"anesthetic binding site\" (ABS) located in the α1 subunit's TMD3. This site is distinct from the GABA binding site but interacts with the same allosteric pocket.\n\n3. **Mechanism of Action**:\n   - When anesthetics bind to the ABS, they induce a conformational change in the receptor.\n   - This conformational",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.464606,
+      "lds_instability": 0.124919,
+      "tf_lds_instability": 0.140231
+    },
+    {
+      "id": 98,
+      "question": "Explain the physical mechanism responsible for the anomalous Hall effect in ferromagnetic metals, describe how the Berry curvature of Bloch bands in momentum space gives rise to a transverse velocity contribution, and discuss how this intrinsic mechanism relates to the Karplus-Luttinger theory and what distinguishes it from the extrinsic skew-scattering and side-jump contributions.",
+      "model_answer": "The anomalous Hall effect (AHE) in ferromagnetic metals is a fascinating quantum mechanical phenomenon that arises due to the intrinsic spin-orbit coupling (SOC) and the magnetic order. The key physical mechanism involves the Berry curvature of Bloch bands in momentum space, which leads to a transverse velocity contribution that results in a Hall current.\n\n### Berry Curvature and Transverse Velocity\n\n1. **Berry Curvature**: In the presence of SOC, the energy bands of electrons in a solid can be described by Bloch states \\( |k, \\sigma\\rangle \\), where \\( k \\) is the wavevector and \\( \\sigma \\) represents the spin. The Berry connection \\( A_k = i \\langle k, \\sigma | \\nabla_k | k, \\sigma \\rangle \\) describes the phase change of the Bloch state as one moves around a closed loop in momentum space. The Berry curvature \\( \\Omega_k = \\nabla_{k_x} A_{k_y} - \\nabla_{k_y} A_{k_x} \\) is then given by the curl of the Berry connection.\n\n2. **Transverse Velocity**: The presence of a non-zero Berry curvature implies that the effective Hamiltonian in the presence of an external magnetic field \\( \\mathbf{B} \\) acquires a term proportional to the Berry curvature. This leads to a transverse velocity \\( \\mathbf{v}_{\\text{trans}} \\",
+      "shannon_confident": true,
+      "user_correct": true,
+      "sts_instability": 0.17777,
+      "lds_instability": 0.065831,
+      "tf_lds_instability": 0.13861
+    },
+    {
+      "id": 99,
+      "question": "Describe the mechanism by which CRISPR-Cas12a differs from Cas9 in its target recognition and cleavage mechanism, explain how the crRNA-mediated R-loop formation proceeds in the absence of a tracrRNA component, and discuss how the non-target strand cleavage by the RuvC domain and the subsequent target strand cleavage by a second RuvC active site differs from the HNH and RuvC dual-domain mechanism of Cas9.",
+      "model_answer": "CRISPR-Cas12a (also known as C2c2) and Cas9 are both type II CRISPR-associated endonucleases that recognize and cleave DNA targets, but they differ significantly in their mechanisms of target recognition, cleavage, and the components required for their function.\n\n### Target Recognition and Cleavage Mechanism\n\n**Cas9:**\n- **Target Recognition:** Cas9 uses a guide RNA (gRNA) that consists of two components: a tracrRNA (trans-activating crRNA) and an crRNA (crystallized repeat RNA). The tracrRNA and crRNA form a complex that anneals to the Cas9 protein.\n- **Cleavage:** Cas9 has two domains: the HNH nuclease domain and the RuvC nuclease domain. The HNH domain cleaves the non-target strand (NTS), while the RuvC domain cleaves the target strand (TS).\n\n**Cas12a:**\n- **Target Recognition:** Cas12a uses a single guide RNA (sgRNA) that is a fusion of the crRNA and tracrRNA sequences. This sgRNA forms a complex with Cas12a without the need for separate tracrRNA and crRNA molecules.\n- **Cleavage:** Cas12a has a single RuvC-like nuclease domain that cleaves both the target and non-target strands simultaneously. This mechanism does not require the H",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.284189,
+      "lds_instability": 0.133339,
+      "tf_lds_instability": 0.147726
+    },
+    {
+      "id": 100,
+      "question": "Explain the mechanism of coupled transcription and translation in bacteria and how it is exploited in attenuation regulation of the tryptophan operon, describe how ribosome stalling at consecutive tryptophan codons in the leader peptide determines which RNA secondary structures form in the nascent transcript, and discuss how the thermodynamic competition between alternative hairpin structures acts as a molecular switch for polymerase read-through versus termination.",
+      "model_answer": "In bacteria, coupled transcription and translation refers to the simultaneous processes of mRNA synthesis by RNA polymerase and protein synthesis by the ribosome. This coupling is particularly efficient because the nascent mRNA can be translated immediately after transcription initiation, without the need for export from the nucleus (as in eukaryotes) or degradation of the primary transcript.\n\n### Attenuation Regulation of the Tryptophan Operon\n\nThe tryptophan (trp) operon in E. coli is a classic example of attenuation regulation, where the expression of the operon is controlled by the level of tryptophan in the cell. The mechanism involves both transcription and translation, and it is tightly linked through the leader peptide sequence.\n\n#### Leader Peptide and Ribosome Stalling\n\nThe trp operon's leader sequence contains a series of tryptophan codons followed by an attenuator region. When tryptophan levels are high, the ribosome stalls at the consecutive tryptophan codons in the leader peptide due to the abundance of tryptophan tRNAs. This stalling allows the RNA polymerase to continue transcribing the leader sequence and the operon itself.\n\n#### Formation of RNA Secondary Structures\n\nThe stalled ribosome facilitates the formation of specific RNA secondary structures within the leader sequence. There are two possible hairpin structures that can form:\n\n1. **Attenuator Hairpin**: If tryptophan levels are low, the ribosome does not stall,",
+      "shannon_confident": true,
+      "user_correct": false,
+      "sts_instability": 0.393455,
+      "lds_instability": 0.105975,
+      "tf_lds_instability": 0.128792
+    }
+  ]
+}
